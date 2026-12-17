@@ -1,0 +1,37 @@
+capital = 46
+
+set_research_slots = 3
+set_convoys = 60
+
+recruit_character = ROM_Constantinescu_Emil
+recruit_character = ROM_Corneliu_Vadim
+recruit_character = ROM_Ilie_Verdet
+recruit_character = ROM_Mikhail_I
+recruit_character = ROM_Ion_Iliescu_c
+recruit_character = ROM_Corneliu_Vadim_c
+recruit_character = ROM_Ilie_Verdet_c
+recruit_character = ROM_Mikhail_c
+recruit_character = ROM_Traian_Băsescu_c
+recruit_character = ROM_Mugur_Isărescu_c
+recruit_character = ROM_Mishka_Blue_c
+recruit_character = ROM_Mishka_Green_c
+recruit_character = ROM_Mishka_Red_c
+recruit_character = ROM_Denis_Bulka_c
+
+set_politics = {
+    ruling_party = democratic
+    last_election = "1995.11.17"
+    election_frequency = 60
+    elections_allowed = yes
+}
+
+promote_character = ROM_Constantinescu_Emil
+
+set_popularities = {
+    democratic = 45
+    neutrality = 20
+    communism = 10
+    fascism = 25
+}
+
+oob = "ROM_2000"

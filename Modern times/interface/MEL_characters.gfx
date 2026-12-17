@@ -1,0 +1,23 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_MEL_sculcin_matvey"
+        texturefile = "gfx/leaders/MEL/GFX_MEL_sculcin_matvey.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_MEL_crinj_girl"
+        texturefile = "gfx/leaders/MEL/GFX_MEL_crinj_girl.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_MEL_aleksandr_slysenko_c"
+        texturefile = "gfx/leaders/MEL/GFX_MEL_aleksandr_slysenko_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_MEL_victorovna_mog_c"
+        texturefile = "gfx/leaders/MEL/GFX_MEL_victorovna_mog_c.dds"
+    }
+
+}

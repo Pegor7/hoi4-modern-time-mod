@@ -1,0 +1,32 @@
+state={
+	id=1085
+	name="STATE_1085"
+
+	history={
+		victory_points = {
+			11399 1 
+		}
+		
+		
+		
+		victory_points = {
+			9452 1 
+		}
+		
+		owner = POL
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = POL
+
+	}
+
+	provinces={
+	   266 9327 9372 11386
+	}
+	manpower=2464600
+
+	state_category=town
+
+	local_supplies=9.0 
+}

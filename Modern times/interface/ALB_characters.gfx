@@ -1,0 +1,23 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_ALB_hashim_tachi"
+        texturefile = "gfx/leaders/ALB/GFX_ALB_hashim_tachi.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ALB_hysni_miloshi"
+        texturefile = "gfx/leaders/ALB/GFX_ALB_hysni_miloshi.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ALB_redjel_meydani"
+        texturefile = "gfx/leaders/ALB/GFX_ALB_redjel_meydani.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ALB_sali_berisha"
+        texturefile = "gfx/leaders/ALB/GFX_ALB_sali_berisha.dds"
+    }
+
+}

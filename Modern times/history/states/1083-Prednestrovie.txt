@@ -1,0 +1,26 @@
+state={
+	id=1083
+	name="STATE_1083"
+	manpower = 474600
+	
+	state_category = rural
+	
+	history=
+	{
+		victory_points = {
+			13417 20
+		}
+		owner = PRD
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+		}
+
+		add_core_of = MOL
+	}
+	provinces={
+		13415 13416 13417 13418
+	}
+
+	local_supplies=0.0 
+}

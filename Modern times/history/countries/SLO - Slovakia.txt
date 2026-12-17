@@ -1,0 +1,25 @@
+capital = 71
+
+set_research_slots = 4
+set_convoys = 200
+
+add_equipment_to_stockpile = {
+    type = support_equipment
+    amount = 500
+}
+
+set_politics = {
+    ruling_party = democratic
+    last_election = "1999.3.1"
+    election_frequency = 48
+    elections_allowed = yes
+}
+
+set_popularities = {
+    democratic = 55
+    neutrality = 35
+    communism = 5
+    fascism = 5
+}
+
+oob = "SLO_2000"

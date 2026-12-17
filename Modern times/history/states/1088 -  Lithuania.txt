@@ -1,0 +1,30 @@
+state={
+	id=1088
+	name="STATE_1088"
+
+	history={
+		owner = LIE
+		
+		victory_points = {
+			13420 1
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 3
+			air_base = 1
+
+		}
+		add_core_of = LIE
+
+	}
+
+	provinces={
+		13420
+	}
+	manpower = 32645
+	
+	state_category=large_city
+
+	local_supplies=12.0 
+}

@@ -1,0 +1,36 @@
+﻿l_russian:
+
+ UKR:0 "Украина"
+ UKR_DEF:0 "Украина"
+ UKR_ADJ:0 "украинск"
+
+ UKR_andrey_hodac_fascist:0 "Андрей Ходак"
+ UKR_andrey_hodac_fascist_desc:0 "Андрей Ходак — лидер украинского фашистского движения."
+
+ UKR_andrey_hodac_communist:0 "Андрей Ходак"
+ UKR_andrey_hodac_communist_desc:0 "Андрей Ходак — лидер украинского коммунистического движения."
+
+ UKR_leonid_kuchma:0 "Леонид Кучма"
+ UKR_leonid_kuchma_desc:0 "Леонид Кучма - действующий президент Украины."
+
+ UKR_vladimir_poluhovich:0 "Владимир Полюхович"
+ UKR_alecsandr_goncharenko:0 "Александр Гончаренко"
+ UKR_andriy_marushchak:0 "Андрей Марущак"
+ UKR_dominik_sedenio:0 "Доминик Сединио"
+
+ UKR_infantry_division:0 "Украинская пехотная дивизия"
+
+ MODERN_TIMES_2000:0 "2000 год"
+ MODERN_TIMES_2000_DESC:0 "Начало игры — 1 января 2000 года"
+ UKR_MODERN_TIMES_2000_DESC:0 "Республика Украина"
+
+ MODERN_TIMES_2026:0 "2026 год"
+ MODERN_TIMES_2026_DESC:0 "Начало игры — 1 января 2026 года"
+ UKR_MODERN_TIMES_2026_DESC:0 "Украина — 2026 год"
+ 
+ UKR_kommunist:0 "Коммунист Украины"
+ UKR_rynochnyy_uzurpator:0 "Рынковый узурпатор"
+ UKR_istinnyy_ukrainec:0 "Истинный Украинец"
+ UKR_golos_ukrainy:0 "Голос Украины"
+ UKR_yaryy_patriot:0 "Ярый патриот"
+ UKR_prezident:0 "Презедент"

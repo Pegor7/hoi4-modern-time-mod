@@ -1,0 +1,23 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_PRD_igor_smirnov"
+        texturefile = "gfx/leaders/PRD/GFX_PRD_igor_smirnov.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_PRD_dmitriy_corchinsciy"
+        texturefile = "gfx/leaders/PRD/GFX_PRD_dmitriy_corchinsciy.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_PRD_mihail_bergman"
+        texturefile = "gfx/leaders/PRD/GFX_PRD_mihail_bergman.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_PRD_oleg_horjan"
+        texturefile = "gfx/leaders/PRD/GFX_PRD_oleg_horjan.dds"
+    }
+
+}

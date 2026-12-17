@@ -1,0 +1,43 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_BLR_aleksandr_lukashenko"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_aleksandr_lukashenko.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_BLR_anatoliy_lebedko"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_anatoliy_lebedko.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_BLR_victor_chikin"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_victor_chikin.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_BLR_zenon_poznyk"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_zenon_poznyk.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_BLR_aleksandr_lukashenko_c"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_aleksandr_lukashenko_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_BLR_anatoliy_lebedko_c"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_anatoliy_lebedko_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_BLR_victor_chikin_c"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_victor_chikin_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_BLR_zenon_poznyk_c"
+        texturefile = "gfx/leaders/BLR/GFX_BLR_zenon_poznyk_c.dds"
+    }
+
+}

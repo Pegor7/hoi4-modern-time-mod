@@ -1,0 +1,81 @@
+﻿add_namespace = PRD
+
+country_event = {
+    id = PRD.1
+    title = PRD.1.t
+    desc = PRD.1.d
+    picture = GFX_report_event_generic_political
+
+    is_triggered_only = yes
+
+    option = {
+        name = PRD.1.a
+
+        ai_chance = {
+            factor = 90
+        }
+
+        UKR = {
+            annex_country = {
+                target = PRD
+                transfer_troops = yes
+            }
+        }
+    }
+
+    option = {
+        name = PRD.1.b
+
+        ai_chance = {
+            factor = 10
+        }
+
+        PRD = {
+            declare_war_on = {
+                target = UKR
+                type = annex_everything
+            }
+        }
+    }
+}
+
+add_namespace = MOL
+
+country_event = {
+    id = MOL.1
+    title = MOL.1.t
+    desc = MOL.1.d
+    picture = GFX_report_event_generic_political
+
+    is_triggered_only = yes
+
+    option = {
+        name = MOL.1.a
+
+        ai_chance = {
+            factor = 90
+        }
+
+        UKR = {
+            annex_country = {
+                target = MOL
+                transfer_troops = yes
+            }
+        }
+    }
+
+    option = {
+        name = MOL.1.b
+
+        ai_chance = {
+            factor = 10
+        }
+
+        MOL = {
+            declare_war_on = {
+                target = UKR
+                type = annex_everything
+            }
+        }
+    }
+}

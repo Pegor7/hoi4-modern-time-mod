@@ -1,0 +1,30 @@
+ideas = {
+
+    country = {
+
+        VAT_stability_growth_g = {
+            picture = generic_stability
+
+            allowed = {
+                original_tag = VAT
+            }
+
+            modifier = {
+                stability_weekly = 0.001
+            }
+        }
+    
+
+    VAT_construction_speed_g = {
+        picture = generic_construction
+
+        allowed = {
+            original_tag = VAT
+        }
+
+        modifier = {
+            production_speed_buildings_factor = 0.10
+        }
+    }
+  }
+}

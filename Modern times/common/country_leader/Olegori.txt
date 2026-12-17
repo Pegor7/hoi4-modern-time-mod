@@ -1,0 +1,128 @@
+leader_traits = {
+
+UKR_prezident = {
+    random = no
+    sprite = 13
+    political_power_gain = 0.10
+    stability_factor = 0.05
+    }
+
+    UKR_yaryy_patriot = {
+        random = no
+        sprite = 11
+        production_factory_efficiency_gain_factor = 0.05 
+        production_speed_arms_factory_factor = 0.15
+    }
+
+    UKR_golos_ukrainy = {
+    random = no
+    sprite = 13
+    fascism_drift = 0.10
+    political_power_gain = 0.05
+    }
+
+    UKR_istinnyy_ukrainec = {
+    random = no
+    sprite = 13
+    political_power_gain = 0.15
+    fascism_drift = 0.05
+    }
+
+    UKR_rynochnyy_uzurpator = {
+        random = no
+        sprite = 10
+        consumer_goods_factor = -0.15
+        production_speed_industrial_complex_factor = 0.10
+    }
+
+    UKR_kommunist = {
+        random = no
+        sprite = 13
+        communism_drift = 0.10
+    }
+
+    the_pope = {
+        random = no
+        sprite = 11
+        political_power_factor = 0.10
+        stability_factor = 0.10
+        war_support_factor = -0.05
+    }
+
+
+    ROM_liberalism = {
+    random = no
+    sprite = 11
+    research_speed_factor = 0.06
+    democratic_drift = 0.10
+    }
+
+    ROM_kommunist = {
+        random = no
+        sprite = 13
+        communism_drift = 0.10
+    }
+	
+	ROM_democrat = {
+        random = no
+        sprite = 13
+        democratic_drift = 0.10
+    }
+	
+	ROM_fascist = {
+        random = no
+        sprite = 13
+        fascism_drift = 0.10
+    }
+	
+	ROM_neutrality_c = {
+        random = no
+        sprite = 13
+        neutrality_drift = 0.10
+    }
+	
+	ROM_political_power = {
+        random = no
+        sprite = 13
+        political_power_factor = 0.15
+    }
+	
+	ROM_building_power = {
+        random = no
+        sprite = 13
+        production_speed_infrastructure_factor = 0.10
+        production_speed_rail_way_factor = 0.10  
+        production_speed_industrial_complex_factor = 0.10
+    }
+	
+	MOL_P = {
+        random = no
+        sprite = 10
+        political_power_gain = 0.10         `  
+        stability_factor = -0.05            
+	}
+	
+	PRD_P = {
+    random = no
+    sprite = 10                            
+    political_power_gain = 0.15         
+    stability_factor = 0.10            
+    }
+	
+	crinj_girl = {
+    random = no
+    sprite = 10                            
+    political_power_gain = -0.15 
+    political_power_factor = -0.15  
+    industrial_capacity_factory = -0.10 
+    industrial_capacity_dockyard = -0.10 
+    production_factory_max_efficiency_factor = -0.10 
+    production_factory_efficiency_gain_factor = -0.15 
+    production_factory_start_efficiency_factor = -0.05 
+    production_speed_buildings_factor = -0.10 
+    training_time_factor = 0.15  
+    army_attack_factor = -0.10 
+    army_defence_factor = -0.10 
+    }
+	
+}

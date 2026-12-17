@@ -1,0 +1,74 @@
+characters = {
+
+    PRD_igor_smirnov = {
+        name = PRD_igor_smirnov
+        portraits = {
+            civilian = {
+                large = GFX_PRD_igor_smirnov
+            }
+            army = {
+                large = GFX_PRD_igor_smirnov
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = moderatism
+            traits = { PRD_P }
+            desc = PRD_igor_smirnov_desc
+        }
+    }
+	
+	PRD_dmitriy_corchinsciy = {
+        name = PRD_dmitriy_corchinsciy
+        portraits = {
+            civilian = {
+                large = GFX_PRD_dmitriy_corchinsciy
+            }
+            army = {
+                large = GFX_PRD_dmitriy_corchinsciy
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = gen_nazism
+            traits = { PRD_P }
+            desc = PRD_dmitriy_corchinsciy_desc
+        }
+    }
+	
+	PRD_mihail_bergman = {
+        name = PRD_mihail_bergman
+        portraits = {
+            civilian = {
+                large = GFX_PRD_mihail_bergman
+            }
+            army = {
+                large = GFX_PRD_mihail_bergman
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { PRD_P }
+            desc = PRD_mihail_bergman_desc
+        }
+    }
+	
+	PRD_oleg_horjan = {
+        name = PRD_oleg_horjan
+        portraits = {
+            civilian = {
+                large = GFX_PRD_oleg_horjan
+            }
+            army = {
+                large = GFX_PRD_oleg_horjan
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = leninism
+            traits = { PRD_P }
+            desc = PRD_oleg_horjan_desc
+        }
+    }
+}

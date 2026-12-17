@@ -1,0 +1,75 @@
+characters = {
+
+    SER_slobodan_miloshevich = {
+        name = SER_slobodan_miloshevich
+        portraits = {
+            civilian = {
+                large = GFX_SER_slobodan_miloshevich
+            }
+            army = {
+                large = GFX_SER_slobodan_miloshevich
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = despotism
+            traits = { MOL_P }
+            desc = SER_slobodan_miloshevich_desc
+        }
+    }
+	
+	 SER_voislav_koshtunitsa = {
+        name = SER_voislav_koshtunitsa
+        portraits = {
+            civilian = {
+                large = GFX_SER_voislav_koshtunitsa
+            }
+            army = {
+                large = GFX_SER_voislav_koshtunitsa
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { ROM_liberalism }
+            desc = SER_voislav_koshtunitsa_desc
+        }
+    }
+	
+	SER_voislav_sheshel = {
+        name = SER_voislav_sheshel
+        portraits = {
+            civilian = {
+                large = GFX_SER_voislav_sheshel
+            }
+            army = {
+                large = GFX_SER_voislav_sheshel
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = fascism_ideology
+            traits = { ROM_liberalism }
+            desc = SER_voislav_sheshel_desc
+        }
+    }
+	
+	SER_yoshka_broz = {
+        name = SER_yoshka_broz
+        portraits = {
+            civilian = {
+                large = GFX_SER_yoshka_broz
+            }
+            army = {
+                large = GFX_SER_yoshka_broz
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = marxism
+            traits = { ROM_liberalism }
+            desc = SER_yoshka_broz_desc
+        }
+    }
+	
+}

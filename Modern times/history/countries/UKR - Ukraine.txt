@@ -1,0 +1,45 @@
+capital = 202
+
+set_research_slots = 4
+set_convoys = 25
+
+set_technology = {
+    infantry_weapons = 1
+    trench_warfare = 1
+    tech_support = 1
+    tech_engineers = 1
+    gw_artillery = 1
+    interwar_artillery = 1
+    convoy = 1
+	fuel_silos = 1
+    fuel_refining = 1
+    synth_oil_experiments = 1
+}
+
+
+recruit_character = UKR_leonid_kuchma
+recruit_character = UKR_andrey_hodac_fascist
+recruit_character = UKR_andrey_hodac_communist
+recruit_character = UKR_vladimir_poluhovich
+recruit_character = UKR_alecsandr_goncharenko
+recruit_character = UKR_andriy_marushchak
+recruit_character = UKR_dominik_sedenio
+
+set_politics = {
+    ruling_party = democratic
+    last_election = "1999.11.14"
+    election_frequency = 60
+    elections_allowed = yes
+}
+
+promote_character = UKR_leonid_kuchma
+
+set_popularities = {
+    democratic = 25
+    neutrality = 35
+    communism = 35
+    fascism = 5
+}
+
+
+oob = "UKR_2000"

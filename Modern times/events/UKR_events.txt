@@ -1,0 +1,245 @@
+﻿
+add_namespace = hodak_russia
+
+# ==========================================
+# ПЕРВОЕ СОБЫТИЕ УКРАИНЫ
+# ==========================================
+
+country_event = {
+    id = hodak_russia.1
+    title = hodak_russia.1.t
+    desc = hodak_russia.1.d
+    picture = GFX_report_event_generic_diplomatic
+    is_triggered_only = yes
+
+    # 1. УЛЬТИМАТУМ
+    option = {
+        name = hodak_russia.1.a
+
+        set_country_flag = UKR_hodak_ultimatum
+
+        SOV = {
+            country_event = {
+                id = hodak_russia.2
+                days = 2
+            }
+        }
+    }
+
+    # 2. КОМПЕНСАЦИЯ
+    option = {
+        name = hodak_russia.1.b
+
+        set_country_flag = UKR_hodak_compensation
+
+        SOV = {
+            country_event = {
+                id = hodak_russia.4
+                days = 2
+            }
+        }
+    }
+
+    # 3. ОТЛОЖИТЬ
+    option = {
+        name = hodak_russia.1.c
+
+        set_country_flag = UKR_hodak_postponed
+    }
+}
+
+
+# ==========================================
+# СОБЫТИЕ РОССИИ: УЛЬТИМАТУМ
+# ==========================================
+
+country_event = {
+    id = hodak_russia.2
+    title = hodak_russia.2.t
+    desc = hodak_russia.2.d
+    picture = GFX_report_event_generic_diplomatic
+    is_triggered_only = yes
+
+    # РОССИЯ СОГЛАШАЕТСЯ
+    option = {
+        name = hodak_russia.2.a
+
+        UKR = {
+            # Передача четырёх штатов
+            transfer_state = 218
+            transfer_state = 234
+            transfer_state = 235
+            transfer_state = 238
+
+            # Национальные территории Украины
+
+            add_war_support = 0.10
+            clr_country_flag = UKR_hodak_ultimatum
+
+            # Уведомление Украины о согласии
+            country_event = {
+                id = hodak_russia.6
+                days = 1
+            }
+        }
+    }
+
+    # РОССИЯ ОТКАЗЫВАЕТ
+    option = {
+        name = hodak_russia.2.b
+
+        UKR = {
+            create_wargoal = {
+                type = annex_everything
+                target = SOV
+            }
+
+            add_ideas = UKR_hodak_russian_war
+            clr_country_flag = UKR_hodak_ultimatum
+
+            # Уведомление Украины об отказе
+            country_event = {
+                id = hodak_russia.7
+                days = 1
+            }
+        }
+    }
+}
+
+
+# ==========================================
+# СОБЫТИЕ РОССИИ: КОМПЕНСАЦИЯ
+# ==========================================
+
+country_event = {
+    id = hodak_russia.4
+    title = hodak_russia.4.t
+    desc = hodak_russia.4.d
+    picture = GFX_report_event_generic_diplomatic
+    is_triggered_only = yes
+
+    # РОССИЯ СОГЛАШАЕТСЯ
+    option = {
+        name = hodak_russia.4.a
+
+        UKR = {
+            # Передача территорий Украине
+            transfer_state = 218
+            transfer_state = 234
+            transfer_state = 235
+            transfer_state = 238
+
+            # Добавление национальных территорий
+
+            # Национальный дух Украины
+            add_ideas = UKR_hodak_compensation_idea
+
+            clr_country_flag = UKR_hodak_compensation
+
+            # Уведомление Украины о согласии
+            country_event = {
+                id = hodak_russia.6
+                days = 1
+            }
+        }
+
+        # Национальный дух России
+        add_ideas = SOV_hodak_compensation_idea
+    }
+
+    # РОССИЯ ОТКАЗЫВАЕТ
+    option = {
+        name = hodak_russia.4.b
+
+        UKR = {
+            218 = { add_claim_by = UKR }
+            234 = { add_claim_by = UKR }
+            235 = { add_claim_by = UKR }
+            238 = { add_claim_by = UKR }
+
+            clr_country_flag = UKR_hodak_compensation
+
+            # Уведомление Украины об отказе
+            country_event = {
+                id = hodak_russia.7
+                days = 1
+            }
+        }
+    }
+}
+
+
+# ==========================================
+# ПОВТОРНЫЕ ПЕРЕГОВОРЫ
+# БЕЗ ТРЕТЬЕГО ВАРИАНТА
+# ==========================================
+
+country_event = {
+    id = hodak_russia.5
+    title = hodak_russia.1.t
+    desc = hodak_russia.1.d
+    picture = GFX_report_event_generic_diplomatic
+    is_triggered_only = yes
+
+    # УЛЬТИМАТУМ
+    option = {
+        name = hodak_russia.1.a
+
+        set_country_flag = UKR_hodak_ultimatum
+
+        SOV = {
+            country_event = {
+                id = hodak_russia.2
+                days = 2
+            }
+        }
+    }
+
+    # КОМПЕНСАЦИЯ
+    option = {
+        name = hodak_russia.1.b
+
+        set_country_flag = UKR_hodak_compensation
+
+        SOV = {
+            country_event = {
+                id = hodak_russia.4
+                days = 2
+            }
+        }
+    }
+}
+
+
+# ==========================================
+# УКРАИНА: РОССИЯ СОГЛАСИЛАСЬ
+# ==========================================
+
+country_event = {
+    id = hodak_russia.6
+    title = hodak_russia.6.t
+    desc = hodak_russia.6.d
+    picture = GFX_report_event_generic_diplomatic
+    is_triggered_only = yes
+
+    option = {
+        name = hodak_russia.6.a
+    }
+}
+
+
+# ==========================================
+# УКРАИНА: РОССИЯ ОТКАЗАЛА
+# ==========================================
+
+country_event = {
+    id = hodak_russia.7
+    title = hodak_russia.7.t
+    desc = hodak_russia.7.d
+    picture = GFX_report_event_generic_diplomatic
+    is_triggered_only = yes
+
+    option = {
+        name = hodak_russia.7.a
+    }
+}

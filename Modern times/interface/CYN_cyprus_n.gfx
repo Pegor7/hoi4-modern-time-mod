@@ -1,0 +1,8 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_CYN_rauf_denktash"
+        texturefile = "gfx/leaders/CYN/GFX_CYN_rauf_denktash.dds"
+    }
+
+}

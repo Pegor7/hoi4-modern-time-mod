@@ -1,0 +1,13 @@
+VAT_category = {
+
+    icon = infiltrate_state
+    
+    picture = GFX_decision_cat_generic_roman_empire
+
+    priority = 100
+
+    allowed = {
+        
+        original_tag = VAT
+    }		
+}

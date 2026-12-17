@@ -1,0 +1,8 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_BOS_egor"
+        texturefile = "gfx/leaders/BOS/GFX_BOS_egor.dds"
+    }
+
+}

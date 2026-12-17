@@ -1,0 +1,270 @@
+characters = {
+
+    ROM_Constantinescu_Emil = {
+        name = ROM_Constantinescu_Emil
+        portraits = {
+            civilian = {
+                large = GFX_ROM_Constantinescu_Emil
+            }
+            army = {
+                large = GFX_ROM_Constantinescu_Emil
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { ROM_liberalism }
+            desc = ROM_Constantinescu_Emil_desc
+        }
+    }
+	
+	ROM_Corneliu_Vadim = {
+        name = ROM_Corneliu_Vadim
+        portraits = {
+            civilian = {
+                large = GFX_ROM_Corneliu_Vadim
+            }
+            army = {
+                large = GFX_ROM_Corneliu_Vadim
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = fascism_ideology
+            traits = { ROM_liberalism }
+            desc = ROM_Corneliu_Vadim_desc
+        }
+    }
+	
+	ROM_Ilie_Verdet = {
+        name = ROM_Ilie_Verdet
+        portraits = {
+            civilian = {
+                large = GFX_ROM_Ilie_Verdet
+            }
+            army = {
+                large = GFX_ROM_Ilie_Verdet
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = marxism
+            traits = { ROM_liberalism }
+            desc = ROM_Ilie_Verdet_desc
+        }
+    }
+	
+	ROM_Mikhail_I = {
+        name = ROM_Mikhail_I
+        portraits = {
+            civilian = {
+                large = GFX_ROM_Mikhail_I
+            }
+            army = {
+                large = GFX_ROM_Mikhail_I
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = centrism
+            traits = { ROM_liberalism }
+            desc = ROM_Mikhail_I_desc
+        }
+    }
+	
+	 ROM_Ilie_Verdet_c = {
+        name = ROM_Ilie_Verdet_c
+        portraits = {
+            civilian = {
+                small = GFX_ROM_Ilie_Verdet_c
+            }
+            army = {
+                small = GFX_ROM_Ilie_Verdet_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = ROM_Ilie_Verdet_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_kommunist }
+            can_be_fired = yes
+        }
+    }
+
+    ROM_Corneliu_Vadim_c = {
+        name = ROM_Corneliu_Vadim_c
+        portraits = {
+            civilian = {
+                small = GFX_ROM_Corneliu_Vadim_c
+            }
+            army = {
+                small = GFX_ROM_Corneliu_Vadim_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = ROM_Corneliu_Vadim_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_fascist }
+            can_be_fired = yes
+        }
+    }
+
+    ROM_Ion_Iliescu_c = {
+        name = ROM_Ion_Iliescu_c
+        portraits = {
+            civilian = {
+                small = GFX_ROM_Ion_Iliescu_c
+            }
+            army = {
+                small = GFX_ROM_Ion_Iliescu_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = ROM_Ion_Iliescu_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_democrat }
+            can_be_fired = yes
+        }
+    }
+
+    ROM_Mikhail_c = {
+        name = ROM_Mikhail_c
+        portraits = {
+            civilian = {
+                small = GFX_ROM_Mikhail_c
+            }
+            army = {
+                small = GFX_ROM_Mikhail_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = ROM_Mikhail_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_neutrality_c }
+            can_be_fired = yes
+        }
+    }
+	
+	ROM_Mugur_Isărescu_c = {
+        name = ROM_Mugur_Isărescu_c
+        portraits = {
+            civilian = {
+                small = GFX_ROM_Mugur_Isărescu_c
+            }
+            army = {
+                small = GFX_ROM_Mugur_Isărescu_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = ROM_Mugur_Isărescu_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_political_power }
+            can_be_fired = yes
+        }
+    }
+	
+	ROM_Traian_Băsescu_c = {
+        name = ROM_Traian_Băsescu_c
+        portraits = {
+            civilian = {
+                small = GFX_ROM_Traian_Băsescu_c
+            }
+            army = {
+                small = GFX_ROM_Traian_Băsescu_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = ROM_Traian_Băsescu_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_building_power }
+            can_be_fired = yes
+        }
+    }
+	
+	ROM_Mishka_Blue_c = {
+        name = ROM_Mishka_Blue_c
+        portraits = {
+            army = {
+                large = GFX_ROM_Mishka_Blue_c
+            }
+        }
+        corps_commander = {
+            skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			traits = { trait_reckless organizer infantry_officer }
+        }
+    }
+	
+	ROM_Mishka_Green_c = {
+        name = ROM_Mishka_Green_c
+        portraits = {
+            army = {
+                large = GFX_ROM_Mishka_Green_c
+            }
+        }
+        corps_commander = {
+            skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			traits = { trait_reckless organizer infantry_officer }
+        }
+    }
+	
+	ROM_Mishka_Red_c = {
+        name = ROM_Mishka_Red_c
+        portraits = {
+            army = {
+                large = GFX_ROM_Mishka_Red_c
+            }
+        }
+        corps_commander = {
+            skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			traits = { trait_reckless organizer infantry_officer }
+        }
+    }
+	
+	ROM_Denis_Bulka_c = {
+        name = ROM_Denis_Bulka_c
+        portraits = {
+            army = {
+                large = GFX_ROM_Denis_Bulka_c
+            }
+        }
+		field_marshal = {
+		skill = 4
+		attack_skill = 4
+		defense_skill = 3
+		planning_skill = 3
+		logistics_skill = 3
+		traits = { trait_reckless organizer infantry_officer }
+        } 
+    }
+
+}
+

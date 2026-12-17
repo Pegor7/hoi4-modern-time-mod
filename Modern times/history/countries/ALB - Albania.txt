@@ -1,0 +1,28 @@
+capital = 44
+
+set_research_slots = 3
+set_convoys = 0
+
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1997.06.29"
+    election_frequency = 48
+    elections_allowed = yes
+}
+
+recruit_character = ALB_redjel_meydani
+recruit_character = ALB_hashim_tachi
+recruit_character = ALB_hysni_miloshi
+recruit_character = ALB_sali_berisha
+
+set_popularities = {
+    democratic = 35
+    neutrality = 52
+    communism = 8
+    fascism = 5
+}
+
+promote_character = ALB_redjel_meydani
+
+oob = "ALB_2000"

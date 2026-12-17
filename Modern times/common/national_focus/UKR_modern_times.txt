@@ -1,0 +1,1270 @@
+focus_tree = {
+
+    id = UKR_modern_times_focus_tree
+
+    country = {
+        factor = 0
+
+        modifier = {
+            add = 10
+            tag = UKR
+        }
+    }
+
+    default = no
+
+
+    focus = {
+
+        id = UKR_tokmachki
+
+        icon = GFX_goal_generic_fortify_city
+
+        x = 8
+        y = 0
+
+        cost = 5
+
+        completion_reward = {
+
+            200 = {
+
+                add_building_construction = {
+
+                    type = bunker
+
+                    province = 13414
+
+                    level = 100
+
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_vopros_crima
+
+        icon = GFX_goal_generic_neutrality_focus
+
+        x = 6
+        y = 0
+
+        cost = 5
+
+        completion_reward = {
+
+            add_stability = 0.05
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_oborona_crima
+
+        icon = GFX_goal_generic_fortify_city
+
+        x = 6
+        y = 1
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_vopros_crima
+        }
+
+        completion_reward = {
+
+            137 = {
+
+                add_building_construction = {
+
+                    type = bunker
+
+                    province = {
+
+                        all_provinces = yes
+                    }
+
+                    level = 3
+
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_industryly_crim
+
+        icon = GFX_goal_generic_construct_civ_factory
+
+        x = 6
+        y = 2
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_oborona_crima
+        }
+
+        completion_reward = {
+
+            137 = {
+
+                add_building_construction = {
+
+                    type = industrial_complex
+
+                    level = 2
+                }
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_industryly_army_crim
+
+        icon = GFX_goal_generic_construct_mil_factory
+
+        x = 6
+        y = 3
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_industryly_crim
+        }
+
+        completion_reward = {
+
+            137 = {
+
+                add_building_construction = {
+
+                    type = arms_factory
+
+                    level = 2
+                }
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_npz_crim
+
+        icon = GFX_goal_generic_oil_refinery
+
+        x = 6
+        y = 4
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_industryly_army_crim
+        }
+
+        completion_reward = {
+
+            137 = {
+
+                add_building_construction = {
+
+                    type = synthetic_refinery
+
+                    level = 1
+                }
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_smena_cursa
+
+        icon = GFX_goal_generic_national_unity
+
+        x = 12
+        y = 0
+
+        cost = 5
+
+        completion_reward = {
+
+            add_political_power = 150
+
+            add_ideas = {
+                UKR_bazovaya_stabilnost
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_kommunisticheskiy_put
+
+        icon = GFX_goal_support_communism
+        x = 10
+        y = 1
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_smena_cursa
+        }
+
+        mutually_exclusive = {
+
+            focus = UKR_dat_volu_hodacam
+
+            focus = UKR_neytralnyy_put
+        }
+
+        completion_reward = {
+
+            add_popularity = {
+
+                ideology = communism
+
+                popularity = 0.10
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_dat_volu_hodacam
+
+        icon = GFX_goal_support_fascism
+
+        x = 12
+        y = 1
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_smena_cursa
+        }
+
+        mutually_exclusive = {
+
+            focus = UKR_kommunisticheskiy_put
+
+            focus = UKR_neytralnyy_put
+        }
+
+        completion_reward = {
+
+            add_popularity = {
+
+                ideology = fascism
+
+                popularity = 0.10
+            }
+
+            add_ideas = {
+                UKR_hodacism
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_neytralnyy_put
+
+        icon = GFX_goal_generic_neutrality_focus
+
+        x = 14
+        y = 1
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_smena_cursa
+        }
+
+        mutually_exclusive = {
+
+            focus = UKR_kommunisticheskiy_put
+
+            focus = UKR_dat_volu_hodacam
+        }
+
+        completion_reward = {
+
+            add_popularity = {
+
+                ideology = neutrality
+
+                popularity = 0.10
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_vzat_v_ruki_ucrainu
+
+        icon = GFX_vzyat_v_ruki_ukrainu
+
+        x = 12
+        y = 2
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_dat_volu_hodacam
+        }
+
+        completion_reward = {
+
+            add_popularity = {
+
+                ideology = fascism
+
+                popularity = 0.10
+            }
+
+            1082 = {
+
+                create_unit = {
+
+                    division = "name = \"Украинская пехотная дивизия\" division_template = \"Украинская пехотная дивизия\""
+
+                    owner = UKR
+
+                    prioritize_location = 13414
+
+                    count = 6
+                }
+            }
+        }
+    }
+
+
+    focus = {
+
+        id = UKR_novaya_ucraina
+
+        icon = GFX_UKR_new
+
+        x = 12
+        y = 3
+
+        cost = 5
+
+        prerequisite = {
+
+            focus = UKR_vzat_v_ruki_ucrainu
+        }
+
+        available = {
+
+            fascism > 0.40
+        }
+
+        completion_reward = {
+
+            add_ideas = {
+
+                UKR_novaya_ukraina_idea
+            }
+
+            set_politics = {
+
+                ruling_party = fascism
+
+                elections_allowed = no
+            }
+        }
+    }
+
+	focus = {
+    id = UKR_vozvrachenie_pridnestrovya
+    icon = GFX_UKR_PRD
+    x = 12
+    y = 4
+    cost = 10
+
+    prerequisite = {
+        focus = UKR_novaya_ucraina
+    }
+
+	available = {
+    OR = {
+
+        custom_trigger_tooltip = {
+            tooltip = UKR_PRD_no_mol_army
+            AND = {  
+                num_divisions > 0 
+
+                PRD = {
+                    num_divisions = 0
+                }
+            }
+        }
+
+        custom_trigger_tooltip = {
+            tooltip = UKR_PRD_3x_army
+            AND = {
+                PRD = {
+                    num_divisions > 0
+                }
+
+                strength_ratio = {
+                    tag = PRD
+                    ratio > 2.99
+                }
+            }
+        }
+    }
+}
+
+    completion_reward = {
+        add_state_claim = 1083
+
+        PRD = {
+            country_event = {
+                id = PRD.1
+            }
+        }
+    }
+}
+
+focus = {
+    id = UKR_vozvrachenie_starih_territotiy
+    icon = GFX_UKR_MOL
+    x = 12
+    y = 5
+    cost = 10
+
+    available = {
+    OR = {
+
+        # Молдова имеет 0 дивизий
+        # Украине нужна хотя бы 1 дивизия
+        custom_trigger_tooltip = {
+            tooltip = UKR_moldova_no_mol_army
+            AND = {  
+                num_divisions > 0 
+
+                MOL = {
+                    num_divisions = 0
+                }
+            }
+        }
+
+        # У Молдовы есть армия
+        # Украина должна иметь минимум 10 дивизий на 1 молдавскую
+        custom_trigger_tooltip = {
+            tooltip = UKR_moldova_10x_army
+            AND = {
+                MOL = {
+                    num_divisions > 0
+                }
+
+                strength_ratio = {
+                    tag = MOL
+                    ratio > 9.99
+                }
+            }
+        }
+    }
+}
+
+    prerequisite = {
+        focus = UKR_vozvrachenie_pridnestrovya
+    }
+
+    completion_reward = {
+        add_state_claim = 78
+
+        # Открываем отдельную категорию решений по формированию империи
+        set_country_flag = UKR_empire_decision_unlocked
+        custom_effect_tooltip = UKR_empire_decision_unlock_tt
+
+        MOL = {
+            country_event = {
+                id = MOL.1
+            }
+        }
+    }
+}
+
+  focus = {
+    id = UKR_yuzhny_gomel
+    icon = GFX_focus_POL_belarus_army
+    x = 14
+    y = 6
+    cost = 10
+
+	 prerequisite = {
+        focus = UKR_vozvrachenie_starih_territotiy
+    }
+
+    available = {
+        BLR = {
+            exists = yes
+            controls_state = 1084
+        }
+
+		OR = {
+
+        custom_trigger_tooltip = {
+            tooltip = UKR_BLR1_no_mol_army
+            AND = {  
+                num_divisions > 0 
+
+                BLR = {
+                    num_divisions = 0
+                }
+            }
+        }
+
+        custom_trigger_tooltip = {
+            tooltip = UKR_BLR1_5x_army
+            AND = {
+                BLR = {
+                    num_divisions > 0
+                }
+
+                strength_ratio = {
+                    tag = BLR
+                    ratio > 4.99
+                }
+            }
+        }
+    }
+    }
+
+    completion_reward = {
+        BLR = {
+            country_event = { id = BLR.1 }
+        }
+    }
+}
+
+   focus = {
+    id = UKR_polesye_mozyr
+    icon = GFX_focus_POL_belarus_army
+    x = 14
+    y = 7
+    cost = 10
+
+	 prerequisite = {
+        focus = UKR_yuzhny_gomel
+    }
+
+    available = {
+        BLR = {
+            exists = yes
+            controls_state = 94
+            controls_state = 194
+        }
+
+		OR = {
+
+        custom_trigger_tooltip = {
+            tooltip = UKR_BLR_no_mol_army
+            AND = {  
+                num_divisions > 0 
+
+                BLR = {
+                    num_divisions = 0
+                }
+            }
+        }
+
+        custom_trigger_tooltip = {
+            tooltip = UKR_BLR_8x_army
+            AND = {
+                BLR = {
+                    num_divisions > 0
+                }
+
+                strength_ratio = {
+                    tag = BLR
+                    ratio > 7.99
+                }
+            }
+        }
+    }
+    }
+
+    completion_reward = {
+        BLR = {
+            country_event = {
+                id = BLR.2
+            }
+        }
+    }
+}
+
+focus = {
+    id = UKR_poland_claims
+    icon = GFX_focus_generic_attack_poland
+    x = 12
+    y = 6
+    cost = 35
+
+	 prerequisite = {
+        focus = UKR_vozvrachenie_starih_territotiy
+    }
+
+    completion_reward = {
+        92 = {
+            add_claim_by = UKR
+        }
+
+        1086 = {
+            add_claim_by = UKR
+        }
+
+        create_wargoal = {
+            type = take_state_focus
+            target = POL
+        }
+    }
+}
+
+focus = {
+    id = UKR_hodak_ultimatum_russia
+    icon = GFX_focus_SWE_reclaiming_the_rus
+    x = 10
+    y = 6
+    cost = 10
+
+    prerequisite = {
+        focus = UKR_vozvrachenie_starih_territotiy
+    }
+
+    available = {
+        has_government = fascism
+    }
+
+    completion_reward = {
+        country_event = {
+            id = hodak_russia.1
+            days = 1
+        }
+    }
+}
+
+    UKR_kommunist = {
+
+        random = no
+
+        sprite = 13
+
+        country_leader = {
+
+            communism_drift = 0.10
+        }
+
+        political_advisor = {
+
+            communism_drift = 0.10
+        }
+    }
+	# ==========================================
+    # ПРОМЫШЛЕННАЯ ВЕТКА
+    # ==========================================
+
+    focus = {
+        id = UKR_vosstanovlenie_prom_potenciala
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 2
+        y = 0
+        cost = 10 # 70 дней
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = industrial_complex
+                        size > 1
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_vosstanovlenie_prom_idea
+        }
+    }
+
+    focus = {
+        id = UKR_privatizaciya_gospredpriyatiy
+        icon = GFX_goal_generic_consumer_goods
+        x = 2
+        y = 1
+        cost = 5 # 35 дней
+
+        prerequisite = {
+            focus = UKR_vosstanovlenie_prom_potenciala
+        }
+
+        completion_reward = {
+            add_war_support = -0.05
+            add_ideas = UKR_privatizaciya_idea
+        }
+    }
+
+    focus = {
+        id = UKR_privlechenie_inostrannyh_investiciy
+        icon = GFX_goal_generic_intelligence_exchange
+        x = 2
+        y = 2
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_privatizaciya_gospredpriyatiy
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = industrial_complex
+                        size > 1
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            add_timed_idea = {
+                idea = UKR_inostrannye_investicii_idea
+                days = 180
+            }
+        }
+    }
+
+    # --- ЛЕВОЕ ОТВЕТВЛЕНИЕ ---
+
+    focus = {
+        id = UKR_modernizaciya_metalurgiynyh_kombinativ
+        icon = GFX_goal_generic_construction2
+        x = 0
+        y = 3
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_privlechenie_inostrannyh_investiciy
+        }
+
+        completion_reward = {
+            # Днепропетровск (ID 226)
+            226 = {
+                add_resource = {
+                    type = steel
+                    amount = 25
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            # Запорожье (ID 200)
+            200 = {
+                add_resource = {
+                    type = steel
+                    amount = 10
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            # Полтава (ID 259)
+            259 = {
+                add_resource = {
+                    type = steel
+                    amount = 15
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            add_tech_bonus = {
+                name = UKR_modernizaciya_metalurgiynyh_kombinativ
+                bonus = 0.50
+                uses = 2
+                category = excavation_tech
+            }
+        }
+    }
+
+    focus = {
+        id = UKR_razvitie_zapadnyh_mestorozhdeniy
+        icon = GFX_goal_generic_oil_refinery
+        x = 0
+        y = 4
+        cost = 5 # 35 дней
+
+        prerequisite = {
+            focus = UKR_modernizaciya_metalurgiynyh_kombinativ
+        }
+
+        completion_reward = {
+            # Львов (ID 91)
+            91 = {
+                add_resource = {
+                    type = oil
+                    amount = 12
+                }
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = synthetic_refinery
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            # Станислав (ID 89)
+            89 = {
+                add_resource = {
+                    type = oil
+                    amount = 10
+                }
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = synthetic_refinery
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            add_tech_bonus = {
+                name = UKR_razvitie_zapadnyh_mestorozhdeniy
+                bonus = 0.50
+                uses = 1
+                category = synth_resources
+            }
+        }
+    }
+
+    focus = {
+        id = UKR_dobycha_alyuminievyh_rud
+        icon = GFX_goal_generic_construction
+        x = 0
+        y = 5
+        cost = 5 # 35 дней
+
+        prerequisite = {
+            focus = UKR_razvitie_zapadnyh_mestorozhdeniy
+        }
+
+        completion_reward = {
+            # Житомир (ID 201)
+            201 = {
+                add_resource = {
+                    type = aluminium
+                    amount = 8
+                }
+            }
+            # Днепропетровск (ID 226)
+            226 = {
+                add_resource = {
+                    type = aluminium
+                    amount = 6
+                }
+            }
+            # Закарпатье (проверь ID стейта в своём моде, в ваниле 73)
+            73 = {
+                add_resource = {
+                    type = aluminium
+                    amount = 6
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = UKR_okonchatelno_usilit_centry_raskopok
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 0
+        y = 6
+        cost = 5 # 35 дней
+
+        prerequisite = {
+            focus = UKR_dobycha_alyuminievyh_rud
+        }
+
+        completion_reward = {
+            # Днепропетровск (ID 226)
+            226 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            # Львов (ID 91)
+            91 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            # Житомир (ID 201)
+            201 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_prirodnye_bogatstva_ukrainy
+        }
+    }
+
+
+
+
+    # ==========================================
+    # ПРАВОЕ ОТВЕТВЛЕНИЕ — МОРСКАЯ ПРОМЫШЛЕННОСТЬ
+    # ==========================================
+
+    focus = {
+        id = UKR_rozvytok_natsionalnoho_sudnobuduvannia
+        icon = GFX_goal_generic_construct_naval_dockyard
+        x = 4
+        y = 3
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_privlechenie_inostrannyh_investiciy
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = dockyard
+                        size > 1
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = dockyard
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_naval_industry_idea
+        }
+    }
+
+    focus = {
+        id = UKR_rozshyrennia_korabelnykh_potuzhnostei
+        icon = GFX_focus_generic_refit_civilian_ships
+        x = 4
+        y = 4
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_rozvytok_natsionalnoho_sudnobuduvannia
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = dockyard
+                        size > 2
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = dockyard
+                    level = 3
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_naval_capacity_idea
+        }
+    }
+
+    focus = {
+        id = UKR_prohrama_modernizatsii_eskadryntiv
+        icon = GFX_goal_generic_navy_battleship
+        x = 4
+        y = 5
+        cost = 5 # 35 дней
+
+        prerequisite = {
+            focus = UKR_rozshyrennia_korabelnykh_potuzhnostei
+        }
+
+        completion_reward = {
+            add_tech_bonus = {
+                name = UKR_prohrama_modernizatsii_eskadryntiv
+                bonus = 1.0
+                uses = 2
+                category = naval_equipment
+            }
+            add_ideas = UKR_destroyer_modernization_idea
+        }
+    }
+
+    focus = {
+        id = UKR_zavershennia_morskoho_rozhyrennia
+        icon = GFX_focus_POL_develop_polish_shipbuilding
+        x = 4
+        y = 6
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_prohrama_modernizatsii_eskadryntiv
+        }
+
+        completion_reward = {
+            add_tech_bonus = {
+                name = UKR_zavershennia_morskoho_rozhyrennia
+                bonus = 0.50
+                uses = 2
+                category = naval_equipment
+            }
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = dockyard
+                        size > 2
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = dockyard
+                    level = 3
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_naval_expansion_final_idea
+        }
+    }
+
+    # ==========================================
+    # ИНТЕГРАЦИЯ ПЕРЕДАННЫХ ТЕРРИТОРИЙ
+    # ==========================================
+    focus = {
+    id = UKR_integraciya_peredannyh_territoriy
+    icon = GFX_goal_generic_demand_territory
+    x = 12
+    y = 8
+    cost = 5
+
+    prerequisite = {
+        focus = UKR_hodak_ultimatum_russia
+    }
+
+    prerequisite = {
+        focus = UKR_poland_claims
+    }
+
+    prerequisite = {
+        focus = UKR_polesye_mozyr
+    }
+
+    completion_reward = {
+     set_country_flag = UKR_integraciya_territoriy_razreshena
+	 custom_effect_tooltip = UKR_integraciya_peredannyh_territoriy_tt
+     }
+   }
+
+    # ==========================================
+    # КОНЕЧНЫЙ ФОКУС ВЕТКИ ХОДАКИСТОВ
+    # ==========================================
+    focus = {
+        id = UKR_final_hodakist_ukraina
+        icon = GFX_goal_generic_national_unity
+        x = 12
+        y = 9
+        cost = 10
+
+        prerequisite = {
+            focus = UKR_integraciya_peredannyh_territoriy
+        }
+
+        available = {
+            has_government = fascism
+        }
+
+        completion_reward = {
+            add_ideas = UKR_obedinennaya_ukraina_idea
+        }
+    }
+
+    focus = {
+        id = UKR_programma_vozobnovleniya_promyshlennosti
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 2
+        y = 3
+        cost = 15 # 105 дней
+
+        prerequisite = {
+            focus = UKR_privlechenie_inostrannyh_investiciy
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = industrial_complex
+                        size > 2
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }
+            }
+            add_timed_idea = {
+                idea = UKR_reforma_promyshlennosti_idea
+                days = 365
+            }
+        }
+    }
+
+    focus = {
+        id = UKR_vosstanovit_byluyu_moshch_voennoy_promyshlennosti
+        icon = GFX_goal_generic_construct_mil_factory
+        x = 2
+        y = 4
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_programma_vozobnovleniya_promyshlennosti
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = arms_factory
+                        size > 2
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = arms_factory
+                    level = 3
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_reformirovannyy_voenprom_idea
+        }
+    }
+
+    focus = {
+        id = UKR_okonchit_reformy_promyshlennosti
+        icon = GFX_goal_generic_consumer_goods
+        x = 2
+        y = 5
+        cost = 10 # 70 дней
+
+        prerequisite = {
+            focus = UKR_vosstanovit_byluyu_moshch_voennoy_promyshlennosti
+        }
+
+        available = {
+            NOT = {
+                has_idea = UKR_reforma_promyshlennosti_idea
+            }
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = industrial_complex
+                        size > 1
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = arms_factory
+                        size > 0
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            add_ideas = UKR_reformirovannaya_ekonomika_idea
+        }
+    }
+
+}

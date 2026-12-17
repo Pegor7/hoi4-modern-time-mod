@@ -1,0 +1,75 @@
+characters = {
+
+    ALB_redjel_meydani = {
+        name = ALB_redjel_meydani
+        portraits = {
+            civilian = {
+                large = GFX_ALB_redjel_meydani
+            }
+            army = {
+                large = GFX_ALB_redjel_meydani
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = centrism
+            traits = { MOL_P }
+            desc = ALB_redjel_meydani_desc
+        }
+    }
+	
+	 ALB_sali_berisha = {
+        name = ALB_sali_berisha
+        portraits = {
+            civilian = {
+                large = GFX_ALB_sali_berisha
+            }
+            army = {
+                large = GFX_ALB_sali_berisha
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = conservatism
+            traits = { ROM_liberalism }
+            desc = ALB_sali_berisha_desc
+        }
+    }
+	
+	ALB_hashim_tachi = {
+        name = ALB_hashim_tachi
+        portraits = {
+            civilian = {
+                large = GFX_ALB_hashim_tachi
+            }
+            army = {
+                large = GFX_ALB_hashim_tachi
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = fascism_ideology
+            traits = { ROM_liberalism }
+            desc = ALB_hashim_tachi_desc
+        }
+    }
+	
+	ALB_hysni_miloshi = {
+        name = ALB_hysni_miloshi
+        portraits = {
+            civilian = {
+                large = GFX_ALB_hysni_miloshi
+            }
+            army = {
+                large = GFX_ALB_hysni_miloshi
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = anti_revisionism
+            traits = { ROM_liberalism }
+            desc = ALB_hysni_miloshi_desc
+        }
+    }
+	
+}

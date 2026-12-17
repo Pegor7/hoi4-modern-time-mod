@@ -1,0 +1,30 @@
+state={
+	id=1089
+	name="STATE_1089"
+
+	history={
+		owner = MNC
+		
+		victory_points = {
+			13421 1
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 3
+			air_base = 1
+
+		}
+		add_core_of = MNC
+
+	}
+
+	provinces={
+		13421
+	}
+	manpower = 32455
+	
+	state_category=large_city
+
+	local_supplies=12.0 
+}

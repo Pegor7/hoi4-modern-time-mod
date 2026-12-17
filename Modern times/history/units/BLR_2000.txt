@@ -1,0 +1,66 @@
+division_template = {
+    name = "Белорусская пехотная дивизия"
+    division_names_group = BLR_infantry_division
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        infantry = { x = 2 y = 1 }
+        infantry = { x = 2 y = 2 }
+    }
+    support = {
+        engineer = { x = 0 y = 0 }
+    }
+}
+
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "2-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "3-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "4-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "5-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "6-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "7-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "8-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+    division = {
+        name = "9-я пехотная дивизия"
+        location = 362
+        division_template = "Белорусская пехотная дивизия"
+    }
+}

@@ -1,0 +1,27 @@
+capital = 107
+set_research_slots = 3
+set_convoys = 0
+
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1999.3.1"
+    election_frequency = 60
+    elections_allowed = yes
+}
+
+recruit_character = SER_slobodan_miloshevich
+recruit_character = SER_voislav_koshtunitsa
+recruit_character = SER_voislav_sheshel
+recruit_character = SER_yoshka_broz
+
+set_popularities = {
+    democratic = 48
+    neutrality = 38
+    communism = 4
+    fascism = 10
+}
+
+promote_character = SER_slobodan_miloshevich
+
+oob = "SER_2000"

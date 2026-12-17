@@ -1,0 +1,4 @@
+PAP = {
+    color = rgb { 230 165 30 }
+    color_ui = rgb { 230 165 30 }
+}

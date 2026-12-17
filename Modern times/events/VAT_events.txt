@@ -1,0 +1,81 @@
+add_namespace = VAT_monarchy
+
+
+# ============================================================
+# СОБЫТИЕ 1 — РИМ
+# ============================================================
+
+country_event = {
+    id = VAT_monarchy.1
+
+    title = VAT_monarchy.1.t
+    desc = VAT_monarchy.1.desc
+    picture = GFX_report_event_generic_diplomatic_treaty
+
+    is_triggered_only = yes
+
+    option = {
+        name = VAT_monarchy.1.a
+
+        ai_chance = {
+            factor = 90
+        }
+
+        VAT = {
+            transfer_state = 2
+        }
+
+    }
+
+    option = {
+        name = VAT_monarchy.1.b
+
+        ai_chance = {
+            factor = 10
+        }
+
+        VAT = {
+            add_political_power = 25
+        }
+    }
+}
+
+
+# ============================================================
+# СОБЫТИЕ 2 — ЛАЦИО
+# ============================================================
+
+country_event = {
+    id = VAT_monarchy.2
+
+    title = VAT_monarchy.2.t
+    desc = VAT_monarchy.2.desc
+    picture = GFX_report_event_generic_diplomatic_treaty
+
+    is_triggered_only = yes
+
+    option = {
+        name = VAT_monarchy.2.a
+
+        ai_chance = {
+            factor = 90
+        }
+
+        VAT = {
+            transfer_state = 157
+        }
+
+    }
+
+    option = {
+        name = VAT_monarchy.2.b
+
+        ai_chance = {
+            factor = 10
+        }
+
+        VAT = {
+            add_political_power = 25
+        }
+    }
+}

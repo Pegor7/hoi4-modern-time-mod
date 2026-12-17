@@ -1,0 +1,72 @@
+characters = {
+
+    MEL_sculcin_matvey = {
+        name = MEL_sculcin_matvey
+        portraits = {
+            civilian = {
+                large = GFX_MEL_sculcin_matvey
+            }
+            army = {
+                large = GFX_MEL_sculcin_matvey
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = centrism
+            traits = { MOL_P }
+            desc = MEL_sculcin_matvey_desc
+        }
+    }
+	
+	 MEL_crinj_girl = {
+        name = MEL_crinj_girl
+        portraits = {
+            civilian = {
+                large = GFX_MEL_crinj_girl
+            }
+            army = {
+                large = GFX_MEL_crinj_girl
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = stalinism
+            traits = { crinj_girl }
+            desc = MEL_crinj_girl_desc
+        }
+    }
+	
+	MEL_aleksandr_slysenko_c = {
+        name = MEL_aleksandr_slysenko_c
+        portraits = {
+            army = {
+                large = GFX_MEL_aleksandr_slysenko_c
+            }
+        }
+		field_marshal = {
+		skill = 5
+		attack_skill = 5
+		defense_skill = 5
+		planning_skill = 5
+		logistics_skill = 5
+		traits = { trait_reckless organizer infantry_officer }
+        } 
+    }
+    
+	MEL_victorovna_mog_c = {
+        name = MEL_victorovna_mog_c
+        portraits = {
+            army = {
+                large = GFX_MEL_victorovna_mog_c
+            }
+        }
+        corps_commander = {
+            skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { trait_reckless organizer infantry_officer }
+        }
+    }
+}

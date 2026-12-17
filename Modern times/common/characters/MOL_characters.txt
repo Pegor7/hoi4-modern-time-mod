@@ -1,0 +1,74 @@
+characters = {
+
+    MOL_petr_luchinscy = {
+        name = MOL_petr_luchinscy
+        portraits = {
+            civilian = {
+                large = GFX_MOL_petr_luchinscy
+            }
+            army = {
+                large = GFX_MOL_petr_luchinscy
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { MOL_P }
+            desc = MOL_petr_luchinscy_desc
+        }
+    }
+	
+	MOL_valeriu_pasat = {
+        name = MOL_valeriu_pasat
+        portraits = {
+            civilian = {
+                large = GFX_MOL_valeriu_pasat
+            }
+            army = {
+                large = GFX_MOL_valeriu_pasat
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = despotism
+            traits = { MOL_P }
+            desc = MOL_valeriu_pasat_desc
+        }
+    }
+	
+	MOL_vladimir_voronin = {
+        name = MOL_vladimir_voronin
+        portraits = {
+            civilian = {
+                large = GFX_MOL_vladimir_voronin
+            }
+            army = {
+                large = GFX_MOL_vladimir_voronin
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = leninism
+            traits = { MOL_P }
+            desc = MOL_vladimir_voronin_desc
+        }
+    }
+	
+	MOL_yurie_roshca = {
+        name = MOL_yurie_roshca
+        portraits = {
+            civilian = {
+                large = GFX_MOL_yurie_roshca
+            }
+            army = {
+                large = GFX_MOL_yurie_roshca
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = gen_nazism
+            traits = { MOL_P }
+            desc = MOL_yurie_roshca_desc
+        }
+    }
+}

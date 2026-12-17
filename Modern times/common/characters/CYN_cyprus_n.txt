@@ -1,0 +1,21 @@
+characters = {
+
+    CYN_rauf_denktash = {
+        name = CYN_rauf_denktash
+        portraits = {
+            civilian = {
+                large = GFX_CYN_rauf_denktash
+            }
+            army = {
+                large = GFX_CYN_rauf_denktash
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = conservatism
+            traits = { MOL_P }
+            desc = CYN_rauf_denktash_desc
+        }
+    }
+	
+}

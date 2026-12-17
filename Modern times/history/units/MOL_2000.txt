@@ -1,0 +1,23 @@
+division_template = {
+    name = "Молдавская пехотная дивизия"
+    division_names_group = MOL_infantry_division
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+    }
+}
+
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location =  565
+        division_template = "Молдавская пехотная дивизия"
+    }
+    division = {
+        name = "2-я пехотная дивизия"
+        location =  565
+        division_template = "Молдавская пехотная дивизия"
+    }
+}

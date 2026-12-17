@@ -1,0 +1,23 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_MOL_petr_luchinscy"
+        texturefile = "gfx/leaders/MOL/GFX_MOL_petr_luchinscy.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_MOL_valeriu_pasat"
+        texturefile = "gfx/leaders/MOL/GFX_MOL_valeriu_pasat.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_MOL_vladimir_voronin"
+        texturefile = "gfx/leaders/MOL/GFX_MOL_vladimir_voronin.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_MOL_yurie_roshca"
+        texturefile = "gfx/leaders/MOL/GFX_MOL_yurie_roshca.dds"
+    }
+
+}

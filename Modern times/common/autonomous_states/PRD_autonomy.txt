@@ -1,0 +1,67 @@
+autonomy_state = {
+
+	id = PRD_puppet
+
+	is_puppet = yes
+
+	use_overlord_color = no
+
+	min_freedom_level = 0.50
+
+	manpower_influence = 0.0
+
+	rule = {
+
+		desc = RULE_DESC_IS_A_SUBJECT
+
+		can_not_declare_war = yes
+		can_decline_call_to_war = yes
+
+		can_be_spymaster = no
+		contributes_operatives = no
+		can_create_collaboration_government = no
+
+		can_create_factions = no
+		can_join_factions = no
+		can_join_opposite_factions = no
+
+		can_puppet = no
+		can_send_volunteers = no
+	}
+
+	modifier = {
+
+		# Не отдаёт людские ресурсы Молдове
+		autonomy_manpower_share = 0.0
+
+		# Не отдаёт гражданские фабрики
+		cic_to_overlord_factor = 0.0
+
+		# Не отдаёт военные заводы
+		mic_to_overlord_factor = 0.0
+	}
+
+	ai_subject_wants_higher = {
+		factor = 1.0
+	}
+
+	ai_overlord_wants_lower = {
+		factor = 0.0
+	}
+
+	ai_overlord_wants_garrison = {
+		always = no
+	}
+
+	allowed_levels_filter = {
+		PRD_puppet
+	}
+
+	can_take_level = {
+		always = yes
+	}
+
+	can_lose_level = {
+		always = yes
+	}
+}

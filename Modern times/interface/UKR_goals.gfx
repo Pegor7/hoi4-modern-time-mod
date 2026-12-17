@@ -1,0 +1,34 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_UKR_PRD"
+        texturefile = "gfx/interface/goals/UKR_PRD.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_UKR_MOL"
+        texturefile = "gfx/interface/goals/UKR_MOL.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_vzyat_v_ruki_ukrainu"
+        texturefile = "gfx/interface/goals/vzyat_v_ruki_ukrainu.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_UKR_PRD_P"
+        texturefile = "gfx/interface/goals/UKR_PRD_P.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_UKR_MOL_P"
+        texturefile = "gfx/interface/goals/UKR_MOL_P.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_UKR_new"
+        texturefile = "gfx/interface/goals/UKR_new.dds"
+    }
+
+}
+

@@ -1,0 +1,26 @@
+state=
+{
+	id=766
+	name="STATE_766"
+	manpower = 1183000
+	
+	state_category = rural
+	
+	history= {
+		victory_points = {
+			6727 1
+		}
+		owner = UKR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = UKR
+
+	}
+	provinces=
+	{
+	474 572 6435 6520 6557 9454 11543}
+
+	local_supplies=0.0 
+}

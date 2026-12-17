@@ -1,0 +1,40 @@
+political_actions = {
+
+	ROM_integrate_bulgaria_decision = {
+		icon = GFX_decision_generic_form_nation
+		
+		cost = 100
+		
+		# Час виконання рішення — 30 днів
+		days_remove = 30
+		
+		visible = {
+			has_country_flag = ROM_can_integrate_bulgaria
+		}
+		
+		# Перевірка контролю над 4 регіонами Болгарії
+		available = {
+			48 = { OR = { is_owned_by = ROM is_controlled_by = ROM } }
+			211 = { OR = { is_owned_by = ROM is_controlled_by = ROM } }
+			212 = { OR = { is_owned_by = ROM is_controlled_by = ROM } }
+			801 = { OR = { is_owned_by = ROM is_controlled_by = ROM } }
+		}
+		
+		fire_only_once = yes
+
+		# Виконується МИТТЄВО при натисканні (якщо треба щось сповістити, але можна залишити порожнім)
+		complete_effect = {
+		}
+
+		# Виконується РІВНО ЧЕРЕЗ 30 ДНІВ після натискання
+		remove_effect = {
+			EVERY_STATE = {
+				limit = {
+					is_core_of = BUL
+				}
+				add_core_of = ROM
+			}
+		}
+	}
+
+}

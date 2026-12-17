@@ -1,0 +1,140 @@
+characters = {
+
+    UKR_andrey_hodac_fascist = {
+        name = UKR_andrey_hodac_fascist
+        portraits = {
+            civilian = {
+                large = GFX_UKR_andrey_hodac
+            }
+            army = {
+                large = GFX_UKR_andrey_hodac
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = fascism_ideology
+            traits = { UKR_istinnyy_ukrainec }
+            desc = UKR_andrey_hodac_fascist_desc
+        }
+    }
+
+    UKR_andrey_hodac_communist = {
+        name = UKR_andrey_hodac_communist
+        portraits = {
+            civilian = {
+                large = GFX_UKR_andrey_hodac_comunist
+            }
+            army = {
+                large = GFX_UKR_andrey_hodac_comunist
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = marxism
+            traits = { UKR_prezident }
+            desc = UKR_andrey_hodac_communist_desc
+        }
+    }
+
+    UKR_leonid_kuchma = {
+        name = UKR_leonid_kuchma
+        portraits = {
+            civilian = {
+                large = GFX_UKR_leonid_kuchma
+            }
+            army = {
+                large = GFX_UKR_leonid_kuchma
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { UKR_prezident }
+            desc = UKR_leonid_kuchma_desc
+        }
+    }
+
+    UKR_vladimir_poluhovich = {
+        name = UKR_vladimir_poluhovich
+        portraits = {
+            civilian = {
+                small = GFX_UKR_vladimir_poluhovich
+            }
+            army = {
+                small = GFX_UKR_vladimir_poluhovich
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = UKR_vladimir_poluhovich_advisor
+            ledger = civilian
+            cost = 150
+            traits = { UKR_rynochnyy_uzurpator }
+            can_be_fired = yes
+        }
+    }
+
+    UKR_alecsandr_goncharenko = {
+        name = UKR_alecsandr_goncharenko
+        portraits = {
+            civilian = {
+                small = GFX_UKR_alecsandr_goncharenko
+            }
+            army = {
+                small = GFX_UKR_alecsandr_goncharenko
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = UKR_alecsandr_goncharenko_advisor
+            ledger = civilian
+            cost = 150
+            traits = { UKR_golos_ukrainy }
+            can_be_fired = yes
+        }
+    }
+
+    UKR_andriy_marushchak = {
+        name = UKR_andriy_marushchak
+        portraits = {
+            civilian = {
+                small = GFX_UKR_andriy_marushchak
+            }
+            army = {
+                small = GFX_UKR_andriy_marushchak
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = UKR_andriy_marushchak_advisor
+            ledger = civilian
+            cost = 150
+            traits = { UKR_yaryy_patriot }
+            can_be_fired = yes
+        }
+    }
+
+    UKR_dominik_sedenio = {
+        name = UKR_dominik_sedenio
+        portraits = {
+            civilian = {
+                small = GFX_UKR_dominik_sedenio
+            }
+            army = {
+                small = GFX_UKR_dominik_sedenio
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = UKR_dominik_sedenio_advisor
+            ledger = civilian
+            cost = 150
+            traits = { UKR_kommunist }
+            can_be_fired = yes
+        }
+    }
+}

@@ -1,0 +1,29 @@
+state = {
+	id = 1082
+	name = "STATE_1082" # Zaporozhe
+	manpower = 2000
+	state_category = town
+
+	history = {
+
+		owner = UKR
+		add_core_of = UKR
+		
+		add_dynamic_modifier = {
+	    modifier = UKR_100_BUNKER_LIMIT
+        }
+		
+		victory_points = {
+			13414 3 # Zaporozhe
+		}
+		
+		buildings = {
+			infrastructure = 3 #was: 5
+		}
+		
+	}
+
+	provinces = { 13414 }
+
+	local_supplies = 0.0 
+}

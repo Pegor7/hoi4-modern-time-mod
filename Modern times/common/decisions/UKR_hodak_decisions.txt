@@ -1,0 +1,257 @@
+
+UKR_category = {
+
+    # ==========================================
+    # ПОВТОРНЫЙ УЛЬТИМАТУМ РОССИИ
+    # ==========================================
+
+    UKR_hodak_repeat_ultimatum = {
+        icon = generic_demand_territory
+        cost = 25
+
+        visible = {
+            has_country_flag = UKR_hodak_postponed
+        }
+
+        available = {
+            NOT = {
+                has_war_with = SOV
+            }
+        }
+
+        complete_effect = {
+            clr_country_flag = UKR_hodak_postponed
+
+            country_event = {
+                id = hodak_russia.5
+                days = 1
+            }
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+
+    # ==========================================
+    # ИНТЕГРАЦИЯ ПЕРЕДАННЫХ ТЕРРИТОРИЙ
+    # 25 политической власти
+    # 30 дней
+    # ==========================================
+
+
+    # 1. СТЕЙТЫ 1086 И 92
+
+    UKR_integraciya_1086_92 = {
+        icon = generic_demand_territory
+
+        cost = 25
+        days_remove = 30
+        fire_only_once = yes
+
+        visible = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+        }
+
+        available = {
+            controls_state = 1086
+            controls_state = 92
+        }
+
+        remove_effect = {
+            add_state_core = 1086
+            add_state_core = 92
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+
+    # 2. СТЕЙТ 1084
+
+    UKR_integraciya_1084 = {
+        icon = generic_demand_territory
+
+        cost = 25
+        days_remove = 30
+        fire_only_once = yes
+
+        visible = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+        }
+
+        available = {
+            controls_state = 1084
+        }
+
+        remove_effect = {
+            add_state_core = 1084
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+
+    # 3. СТЕЙТЫ 94 И 194
+
+    UKR_integraciya_94_194 = {
+        icon = generic_demand_territory
+
+        cost = 25
+        days_remove = 30
+        fire_only_once = yes
+
+        visible = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+        }
+
+        available = {
+            controls_state = 94
+            controls_state = 194
+        }
+
+        remove_effect = {
+            add_state_core = 94
+            add_state_core = 194
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+
+    # 4. СТЕЙТ 1083
+
+    UKR_integraciya_1083 = {
+        icon = generic_demand_territory
+
+        cost = 25
+        days_remove = 30
+        fire_only_once = yes
+
+        visible = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+        }
+
+        available = {
+            controls_state = 1083
+        }
+
+        remove_effect = {
+            add_state_core = 1083
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+
+    # 5. СТЕЙТ 78
+
+    UKR_integraciya_78 = {
+        icon = generic_demand_territory
+
+        cost = 25
+        days_remove = 30
+        fire_only_once = yes
+
+        visible = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+        }
+
+        available = {
+            controls_state = 78
+        }
+
+        remove_effect = {
+            add_state_core = 78
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+
+    # 6. СТЕЙТЫ 234, 235, 238 И 218
+
+    UKR_integraciya_234_235_238_218 = {
+        icon = generic_demand_territory
+
+        cost = 25
+        days_remove = 30
+        fire_only_once = yes
+
+        visible = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+        }
+
+        available = {
+            controls_state = 234
+            controls_state = 235
+            controls_state = 238
+            controls_state = 218
+        }
+
+        remove_effect = {
+            add_state_core = 234
+            add_state_core = 235
+            add_state_core = 238
+            add_state_core = 218
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+}
+
+# Отдельная категория решений по формированию Украинской империи
+UKR_empire_category = {
+    UKR_provozglashenie_imperii = {
+        icon = generic_political_reform
+        cost = 0
+        fire_only_once = yes
+
+        visible = {
+            original_tag = UKR
+            has_country_flag = UKR_empire_decision_unlocked
+            NOT = {
+                has_country_flag = UKR_empire_formed
+            }
+        }
+
+        available = {
+            original_tag = UKR
+            controls_state = 1086
+            controls_state = 92
+            controls_state = 94
+            controls_state = 194
+            controls_state = 1084
+            controls_state = 1083
+            controls_state = 78
+            controls_state = 218
+            controls_state = 234
+            controls_state = 235
+            controls_state = 238
+        }
+
+        complete_effect = {
+            set_cosmetic_tag = UKR_EMPIRE
+            set_country_flag = UKR_empire_formed
+            add_manpower = 300000
+        }
+
+        ai_will_do = {
+            factor = 0
+        }
+    }
+}

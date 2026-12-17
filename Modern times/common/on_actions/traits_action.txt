@@ -1,0 +1,24 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            every_country = {
+                every_character = {
+                    limit = {
+                        is_advisor = yes
+                        NOT = { has_trait = UKR_rynochnyy_uzurpator }
+                        NOT = { has_trait = UKR_golos_ukrainy }
+                        NOT = { has_trait = UKR_yaryy_patriot }
+                        NOT = { has_trait = UKR_kommunist }
+						NOT = { has_trait = ROM_kommunist }
+						NOT = { has_trait = ROM_democrat }
+                        NOT = { has_trait = ROM_fascist }
+                        NOT = { has_trait = ROM_neutrality_c }
+                        NOT = { has_trait = ROM_political_power }
+						NOT = { has_trait = ROM_building_power }
+                    }
+                    retire = yes
+                }
+            }
+        }
+    }
+}

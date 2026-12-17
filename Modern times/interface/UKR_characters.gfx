@@ -1,0 +1,38 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_UKR_andrey_hodac"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_andrey_hodac.dds"
+    }
+
+    spriteType = {
+        name = "GFX_UKR_andrey_hodac_comunist"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_andrey_hodac_comunist.dds"
+    }
+
+    spriteType = {
+        name = "GFX_UKR_leonid_kuchma"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_leonid_kuchma.dds"
+    }
+
+    spriteType = {
+        name = "GFX_UKR_vladimir_poluhovich"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_vladimir_poluhovich.dds"
+    }
+
+    spriteType = {
+        name = "GFX_UKR_alecsandr_goncharenko"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_alecsandr_goncharenko.dds"
+    }
+
+    spriteType = {
+        name = "GFX_UKR_andriy_marushchak"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_andriy_marushchak.dds"
+    }
+
+    spriteType = {
+        name = "GFX_UKR_dominik_sedenio"
+        texturefile = "gfx/leaders/UKR/GFX_UKR_dominik_sedenio.dds"
+    }
+
+}

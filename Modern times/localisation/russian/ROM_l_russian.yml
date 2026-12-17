@@ -1,0 +1,5 @@
+l_russian:
+ ROM_industrial_growth_2:0 "Промышленный бум"
+ ROM_industrial_growth_2_desc:0 "Масштабные государственные инвестиции ускоряют постройку гражданских фабрик по всей стране."
+ ROM_civ_factory_speed_permanent:0 "Ускоренная индуствиализация"
+ ROM_can_integrate_bulgaria_tt:0 "Открывает решение: §YИнтеграция Болгарии§!"

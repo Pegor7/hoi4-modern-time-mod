@@ -1,0 +1,25 @@
+capital = 1093
+
+set_research_slots = 3
+set_convoys = 0
+
+
+set_politics = {
+    ruling_party = democratic
+    last_election = "1995.4.15"
+    election_frequency = 60
+    elections_allowed = yes
+}
+
+recruit_character = CYN_rauf_denktash
+
+set_popularities = {
+    democratic = 55
+    neutrality = 35
+    communism = 5
+    fascism = 5
+}
+
+promote_character = CYN_rauf_denktash
+
+oob = "CYN_2000"

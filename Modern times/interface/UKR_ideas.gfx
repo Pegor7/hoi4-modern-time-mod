@@ -1,0 +1,98 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_idea_UKR_hodacism"
+        texturefile = "gfx/interface/ideas/UKR_hodacism.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_BLR_belneftekhim"
+        texturefile = "gfx/interface/ideas/BLR_belneftekhim.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_BLR_belegprom"
+        texturefile = "gfx/interface/ideas/BLR_belegprom.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_BLR_bellesbumprom"
+        texturefile = "gfx/interface/ideas/BLR_bellesbumprom.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_BLR_belgospishcheprom"
+        texturefile = "gfx/interface/ideas/BLR_belgospishcheprom.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_BLR_beltopgaz"
+        texturefile = "gfx/interface/ideas/BLR_beltopgaz.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_BLR_belpromstroymaterialy"
+        texturefile = "gfx/interface/ideas/BLR_belpromstroymaterialy.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_VAT_tipografia_vaticana"
+        texturefile = "gfx/interface/ideas/VAT_tipografia_vaticana.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_VAT_special_conscription"
+        texturefile = "gfx/interface/ideas/VAT_special_conscription.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_MOL_mileshtiy_mich"
+        texturefile = "gfx/interface/ideas/MOL_mileshtiy_mich.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_MOL_automall_group"
+        texturefile = "gfx/interface/ideas/MOL_automall_group.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_MOL_sa_energocom"
+        texturefile = "gfx/interface/ideas/MOL_sa_energocom.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_MOL_mmz"
+        texturefile = "gfx/interface/ideas/MOL_mmz.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_ROM_ford_otosan"
+        texturefile = "gfx/interface/ideas/ROM_ford_otosan.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_ROM_rompetrol"
+        texturefile = "gfx/interface/ideas/ROM_rompetrol.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_ROM_alro_slatina"
+        texturefile = "gfx/interface/ideas/ROM_alro_slatina.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_ROM_chimcomplex"
+        texturefile = "gfx/interface/ideas/ROM_chimcomplex.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_UKR_metinvest"
+        texturefile = "gfx/interface/ideas/UKR_metinvest.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_idea_UKR_DTEK"
+        texturefile = "gfx/interface/ideas/UKR_DTEK.dds"
+    }
+
+}

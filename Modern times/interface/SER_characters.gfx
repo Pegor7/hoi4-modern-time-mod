@@ -1,0 +1,23 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_SER_slobodan_miloshevich"
+        texturefile = "gfx/leaders/SER/GFX_SER_slobodan_miloshevich.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_SER_voislav_koshtunitsa"
+        texturefile = "gfx/leaders/SER/GFX_SER_voislav_koshtunitsa.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_SER_voislav_sheshel"
+        texturefile = "gfx/leaders/SER/GFX_SER_voislav_sheshel.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_SER_yoshka_broz"
+        texturefile = "gfx/leaders/SER/GFX_SER_yoshka_broz.dds"
+    }
+
+}

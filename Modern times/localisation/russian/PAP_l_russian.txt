@@ -1,0 +1,17 @@
+l_russian:
+
+ PAP_neutrality:0 "Папские государства"
+ PAP_neutrality_DEF:0 "Папские государства"
+ PAP_neutrality_ADJ:0 "папский"
+
+ PAP_democratic:0 "Папские государства"
+ PAP_democratic_DEF:0 "Папские государства"
+ PAP_democratic_ADJ:0 "папский"
+
+ PAP_communism:0 "Папские государства"
+ PAP_communism_DEF:0 "Папские государства"
+ PAP_communism_ADJ:0 "папский"
+
+ PAP_fascism:0 "Папские государства"
+ PAP_fascism_DEF:0 "Папские государства"
+ PAP_fascism_ADJ:0 "папский"

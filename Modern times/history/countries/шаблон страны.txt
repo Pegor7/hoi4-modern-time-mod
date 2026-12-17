@@ -1,0 +1,32 @@
+#capital = 202 столица для капитуляции
+#
+#set_research_slots = 4 со старта сколько ячеек исследования
+#set_convoys = 25 конвои со старта (можно оруж и тд прописывать тут)
+#
+#
+#recruit_character = UKR_leonid_kuchma          |
+#recruit_character = UKR_andrey_hodac_fascist   |
+#recruit_character = UKR_andrey_hodac_communist | рукруит нанять для страны советника или лидера
+#recruit_character = UKR_vladimir_poluhovich    | (нанимаются даже те кого нету сразу, например андрей ходак по фашистскому пути со старта тут)
+#recruit_character = UKR_alecsandr_goncharenko  |
+#recruit_character = UKR_andriy_marushchak      |
+#recruit_character = UKR_dominik_sedenio        |
+#
+#set_politics = { политика
+#    ruling_party = democratic партия со старта
+#    last_election = "1999.3.1" последние выборы когда были - будут
+#    election_frequency = 48 не ебу
+#    elections_allowed = yes не ебу
+#}
+#
+#promote_character = UKR_leonid_kuchma нанять сразу кого либо (например со старта вот кучма, можно так и с полит советниками)
+#
+#set_popularities = { популярность разных партий
+#    democratic = 55 демократической
+#    neutrality = 35 нейтральной
+#    communism = 5 коммунистической
+#    fascism = 5 фашистской
+#}
+#
+#
+#oob = "UKR_2000" нужно для названия файла солдат в хистори юнитс

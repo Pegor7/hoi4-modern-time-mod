@@ -1,0 +1,73 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_ROM_Constantinescu_Emil"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Constantinescu_Emil.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Denis_Bulka_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Denis_Bulka_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Ilie_Verdet_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Ilie_Verdet_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Corneliu_Vadim"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Corneliu_Vadim.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Corneliu_Vadim_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Corneliu_Vadim_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Ilie_Verdet"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Ilie_Verdet.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Ion_Iliescu_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Ion_Iliescu_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Mikhail_I"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Mikhail_I.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Mikhail_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Mikhail_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Mishka_Blue_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Mishka_Blue_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Mishka_Green_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Mishka_Green_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Mishka_Red_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Mishka_Red_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Mugur_Isărescu_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Mugur_Isărescu_c.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_ROM_Traian_Băsescu_c"
+        texturefile = "gfx/leaders/ROM/GFX_ROM_Traian_Băsescu_c.dds"
+    }
+
+}

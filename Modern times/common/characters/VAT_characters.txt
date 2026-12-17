@@ -1,0 +1,93 @@
+characters = {
+
+    VAT_jan_pavel_II = {
+        name = jan_pavel_II
+        portraits = {
+            civilian = {
+                large = GFX_VAT_jan_pavel_II
+            }
+            army = {
+                large = GFX_VAT_jan_pavel_II
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = centrism
+            traits = { the_pope }
+            desc = VAT_jan_pavel_II_desc
+        }
+    }
+	
+	VAT_carlo_martini = {
+        name = VAT_carlo_martini
+        portraits = {
+            civilian = {
+                large = GFX_VAT_carlo_martini
+            }
+            army = {
+                large = GFX_VAT_carlo_martini
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { the_pope }
+            desc = GFX_VAT_carlo_martini_desc
+        }
+    }
+	
+	VAT_yozef_ratcinger = {
+        name = VAT_yozef_ratcinger
+        portraits = {
+            civilian = {
+                large = GFX_VAT_yozef_ratcinger
+            }
+            army = {
+                large = GFX_VAT_yozef_ratcinger
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = gen_nazism
+            traits = { the_pope }
+            desc = VAT_yozef_ratcinger_desc
+        }
+    }
+	
+	VAT_oskar_maradyaga = {
+        name = VAT_oskar_maradyaga
+        portraits = {
+            civilian = {
+                large = GFX_VAT_oskar_maradyaga
+            }
+            army = {
+                large = GFX_VAT_oskar_maradyaga
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = marxism
+            traits = { the_pope }
+            desc = VAT_oskar_maradyaga_desc
+        }
+    }
+	
+	VAT_andjelo_sodano = {
+        name = VAT_andjelo_sodano
+        portraits = {
+            civilian = {
+                large = GFX_VAT_andjelo_sodano
+            }
+            army = {
+                large = GFX_VAT_andjelo_sodano
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = despotism
+            traits = { the_pope }
+            desc = VAT_andjelo_sodano_desc
+        }
+    }
+
+}

@@ -1,0 +1,176 @@
+ideas = {
+    country = {
+
+        # Ходакизм
+        UKR_hodacism = {
+            picture = GFX_idea_UKR_hodacism
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                war_support_factor = 0.10
+                fascism_drift = 0.10
+            }
+        }
+
+        # Украина получила территории
+        UKR_hodak_russian_territories = {
+            picture = generic_political_reform
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                war_support_factor = 0.10
+            }
+        }
+
+        # Подготовка к войне с Россией
+        UKR_hodak_russian_war = {
+            picture = generic_aggressive
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                army_attack_factor = 0.10
+                army_breakthrough_factor = 0.10
+            }
+        }
+
+        # Компенсация Украины
+        UKR_hodak_compensation_idea = {
+            picture = generic_economic_reform
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                consumer_goods_factor = 0.15
+            }
+        }
+
+        # Компенсация от Украины
+        SOV_hodak_compensation_idea = {
+            picture = generic_economic_reform
+
+            allowed = {
+                original_tag = SOV
+            }
+
+            modifier = {
+                consumer_goods_factor = -0.15
+            }
+        }
+
+        # Восстановление промышленного потенциала
+        UKR_vosstanovlenie_prom_idea = {
+            picture = generic_production_bonus
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                production_speed_industrial_complex_factor = 0.05
+            }
+        }
+
+        # Приватизация государственных предприятий
+        UKR_privatizaciya_idea = {
+            picture = generic_goods_red_bonus
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                production_factory_max_efficiency_factor = 0.05
+                production_factory_efficiency_gain_factor = 0.10
+            }
+        }
+
+        # Иностранные инвестиции (180 дней через add_timed_idea)
+        UKR_inostrannye_investicii_idea = {
+            picture = generic_foreign_capital
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                production_speed_infrastructure_factor = 0.15
+                production_speed_buildings_factor = 0.10
+            }
+        }
+
+        # Природные богатства Украины
+        UKR_prirodnye_bogatstva_ukrainy = {
+            picture = generic_resource_extraction
+
+            allowed = {
+                original_tag = UKR
+            }
+
+            modifier = {
+                local_resources_factor = 0.10
+            }
+        }
+		
+        UKR_obedinennaya_ukraina_idea = {
+            picture = generic_political_reform
+			
+            allowed = {
+                original_tag = UKR
+            }
+			
+            modifier = {
+                production_speed_buildings_factor = 0.10
+                conscription_factor = 0.20
+                monthly_population = 0.30
+                stability_factor = 0.10
+                war_support_factor = 0.10
+            }
+        }
+		UKR_naval_industry_idea = {
+    picture = generic_naval
+    allowed = { original_tag = UKR }
+    modifier = {
+        dockyard_construction_speed_factor = 0.10
+    }
+}
+
+UKR_naval_capacity_idea = {
+    picture = generic_naval
+    allowed = { original_tag = UKR }
+    modifier = {
+        naval_production_speed_factor = 0.10
+        production_factory_efficiency_gain_factor = 0.10
+    }
+}
+
+UKR_destroyer_modernization_idea = {
+    picture = generic_naval
+    allowed = { original_tag = UKR }
+    modifier = {
+        ship_hull_light_cost_factor = -0.15
+        naval_production_speed_factor = 0.10
+    }
+}
+
+UKR_naval_expansion_final_idea = {
+    picture = generic_naval
+    allowed = { original_tag = UKR }
+    modifier = {
+        naval_production_speed_factor = 0.10
+        ship_hull_cruiser_cost_factor = -0.10
+    }
+}
+
+    }
+}

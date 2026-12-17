@@ -1,0 +1,173 @@
+﻿add_namespace = PRD
+
+country_event = {
+    id = PRD.1
+    title = PRD.1.t
+    desc = PRD.1.d
+    picture = GFX_report_event_generic_political
+
+    is_triggered_only = yes
+
+    option = {
+        name = PRD.1.a
+
+        ai_chance = {
+            factor = 90
+        }
+
+        UKR = {
+            annex_country = {
+                target = PRD
+                transfer_troops = yes
+            }
+
+            1083 = {
+            }
+        }
+    }
+
+    option = {
+        name = PRD.1.b
+
+        ai_chance = {
+            factor = 10
+        }
+
+        PRD = {
+            declare_war_on = {
+                target = UKR
+                type = annex_everything
+            }
+        }
+    }
+}
+
+
+add_namespace = MOL
+
+country_event = {
+    id = MOL.1
+    title = MOL.1.t
+    desc = MOL.1.d
+    picture = GFX_report_event_generic_political
+
+    is_triggered_only = yes
+
+    option = {
+        name = MOL.1.a
+
+        ai_chance = {
+            factor = 90
+        }
+
+        UKR = {
+            annex_country = {
+                target = MOL
+                transfer_troops = yes
+            }
+
+            78 = {
+            }
+        }
+    }
+
+    option = {
+        name = MOL.1.b
+
+        ai_chance = {
+            factor = 10
+        }
+
+        MOL = {
+            declare_war_on = {
+                target = UKR
+                type = annex_everything
+            }
+        }
+    }
+}
+
+
+add_namespace = BLR
+
+country_event = {
+    id = BLR.1
+    title = BLR.1.t
+    desc = BLR.1.d
+    picture = GFX_report_event_generic_diplomatic
+
+    is_triggered_only = yes
+
+    option = {
+        name = BLR.1.a
+
+        ai_chance = {
+            factor = 80
+        }
+
+        1084 = {
+            transfer_state_to = UKR
+        }
+    }
+
+    option = {
+        name = BLR.1.b
+
+        ai_chance = {
+            factor = 20
+        }
+
+        UKR = {
+            create_wargoal = {
+                type = annex_everything
+                target = BLR
+            }
+        }
+    }
+}
+
+country_event = {
+    id = BLR.2
+    title = BLR.2.t
+    desc = BLR.2.d
+    picture = GFX_report_event_generic_diplomatic
+
+    is_triggered_only = yes
+
+    option = {
+        name = BLR.2.a
+
+        ai_chance = {
+            factor = 70
+        }
+
+        94 = {
+            transfer_state_to = UKR
+        }
+
+        194 = {
+            transfer_state_to = UKR
+        }
+
+        94 = {
+        }
+
+        194 = {
+        }
+    }
+
+    option = {
+        name = BLR.2.b
+
+        ai_chance = {
+            factor = 30
+        }
+
+        UKR = {
+            create_wargoal = {
+                type = annex_everything
+                target = BLR
+            }
+        }
+    }
+}

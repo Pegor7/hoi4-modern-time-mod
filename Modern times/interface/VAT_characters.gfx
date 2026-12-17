@@ -1,0 +1,27 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_VAT_jan_pavel_II"
+        texturefile = "gfx/leaders/VAT/GFX_VAT_jan_pavel_II.dds"
+    }
+    
+	 spriteType = {
+        name = "GFX_VAT_andjelo_sodano"
+        texturefile = "gfx/leaders/VAT/GFX_VAT_andjelo_sodano.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_VAT_carlo_martini"
+        texturefile = "gfx/leaders/VAT/GFX_VAT_carlo_martini.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_VAT_oskar_maradyaga"
+        texturefile = "gfx/leaders/VAT/GFX_VAT_oskar_maradyaga.dds"
+    }
+	
+	 spriteType = {
+        name = "GFX_VAT_yozef_ratcinger"
+        texturefile = "gfx/leaders/VAT/GFX_VAT_yozef_ratcinger.dds"
+    }
+}

@@ -1,0 +1,32 @@
+capital = 78
+
+set_research_slots = 4
+set_convoys = 200
+
+add_equipment_to_stockpile = {
+    type = support_equipment
+    amount = 500
+}
+
+set_politics = {
+    ruling_party = democratic
+    last_election = "1996.12.01"
+    election_frequency = 48
+    elections_allowed = yes
+}
+
+recruit_character = MOL_petr_luchinscy
+recruit_character = MOL_yurie_roshca
+recruit_character = MOL_vladimir_voronin
+recruit_character = MOL_valeriu_pasat
+
+set_popularities = {
+    democratic = 20
+    neutrality = 30
+    communism = 45
+    fascism = 5
+}
+
+promote_character = MOL_petr_luchinscy
+
+oob = "MOL_2000"

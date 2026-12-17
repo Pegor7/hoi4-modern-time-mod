@@ -1,0 +1,44 @@
+# characters = { везде нужно, открываем чэрэктерс
+#
+#    UKR_andrey_hodac_fascist = { название "переменной"
+#        name = UKR_andrey_hodac_fascist название советника/правителя
+#        portraits = { портерт
+#            civilian = { для цивильных
+#                large = GFX_UKR_andrey_hodac айди большой картинки (large) для лидеров стран и командующих армиями
+#            }
+#            army = { для армейских
+#                large = GFX_UKR_andrey_hodac айди большой картинки (large) для лидеров стран и командующих армиями
+#            }
+#        }
+#        gender = male гендер, хз зачем, он не на что не влияет кроме как косетический тэг
+#        country_leader = { то что это лидер страны
+#            ideology = fascism_ideology идеология (прописывается не просто фашизм, демократия и тд, а под идеология (пример нацизм, ленинизм, либерализм и тд)
+#            traits = { UKR_istinnyy_ukrainec } трейт - должность/роль которая что то дает
+#            desc = UKR_andrey_hodac_fascist_desc деск в локализации можно дать описание персонажу
+#        }
+#    }
+#
+#
+#
+#    UKR_vladimir_poluhovich = {  название "переменной"
+#        name = UKR_vladimir_poluhovich  название советника/правителя
+#        portraits = { портерт
+#            civilian = { для цивильных
+#                small = GFX_UKR_vladimir_poluhovich айди маленькой картинки (small) для советников
+#            }
+#            army = { для армейских
+#                small = GFX_UKR_vladimir_poluhovich айди маленькой картинки (small) для советников
+#            }
+#        }
+#        gender = male гендер, хз зачем, он не на что не влияет кроме как косетический тэг
+#        advisor = { то что это советник 
+#            slot = political_advisor слот (например полит советник, главнокомандующий армией главнокомандующий ввс и тд)
+#            idea_token = UKR_vladimir_poluhovich_advisor уникальный идея токен
+#            ledger = civilian какой советник (цивильный)
+#            cost = 150 стоимость в полит власти
+#            traits = { UKR_rynochnyy_uzurpator } трейт - должность/роль которая что то дает
+#            can_be_fired = yes хз что это честно, вроде то что можно его заменить, но не уверен
+#        }
+#    }
+#}
+    

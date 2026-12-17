@@ -1,0 +1,285 @@
+bookmarks = {
+
+    bookmark = {
+
+       name = "MODERN_TIMES_2000"
+       desc = "MODERN_TIMES_2000_DESC"
+       date = 2000.1.1.12
+       picture = "GFX_select_date_1936"
+	   default_country = "UKR"
+	   default = yes
+	   filters = { new_content continent }
+
+
+        UKR = {
+			name = "UKR_BLITZKRIEG_NAME"
+			history = UKR_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		SOV = {
+			name = "SOV_BLITZKRIEG_NAME"
+			history = SOV_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		"---"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		
+		MOL = {
+		    minor = yes
+			name = "MOL_BLITZKRIEG_NAME"
+			history = MOL_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		PRD = {
+		    minor = yes
+			name = "PRD_BLITZKRIEG_NAME"
+			history = PRD_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		ROM = {
+		    minor = yes
+			name = "ROM_BLITZKRIEG_NAME"
+			history = ROM_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		VAT = {
+		    minor = yes
+			name = "VAT_BLITZKRIEG_NAME"
+			history = VAT_BLITZKRIEG_DESC
+			ideology = neutrality
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		LIE = {
+		    minor = yes
+			name = "LIE_BLITZKRIEG_NAME"
+			history = LIE_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		SAN = {
+		    minor = yes
+			name = "SAN_BLITZKRIEG_NAME"
+			history = SAN_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		ADR = {
+		    minor = yes
+			name = "ADR_BLITZKRIEG_NAME"
+			history = ADR_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		SER = {
+		    minor = yes
+			name = "SER_BLITZKRIEG_NAME"
+			history = SER_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		BOS = {
+		    minor = yes
+			name = "BOS_BLITZKRIEG_NAME"
+			history = BOS_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		ALB = {
+		    minor = yes
+			name = "ALB_BLITZKRIEG_NAME"
+			history = ALB_BLITZKRIEG_DESC
+			ideology = neutrality
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		BLR = {
+		    minor = yes
+			name = "BLR_BLITZKRIEG_NAME"
+			history = BLR_BLITZKRIEG_DESC
+			ideology = neutrality
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		CYP = {
+		    minor = yes
+			name = "CYP_BLITZKRIEG_NAME"
+			history = CYP_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		CYN = {
+		    minor = yes
+			name = "CYN_BLITZKRIEG_NAME"
+			history = CYN_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		GIB = {
+		    minor = yes
+			name = "GIB_BLITZKRIEG_NAME"
+			history = GIB_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		AAD = {
+		    minor = yes
+			name = "AAD_BLITZKRIEG_NAME"
+			history = AAD_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		SPI = {
+		    minor = yes
+			name = "SPI_BLITZKRIEG_NAME"
+			history = SPI_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		JER = {
+		    minor = yes
+			name = "JER_BLITZKRIEG_NAME"
+			history = JER_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		GUE = {
+		    minor = yes
+			name = "GUE_BLITZKRIEG_NAME"
+			history = GUE_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		FAI = {
+		    minor = yes
+			name = "FAI_BLITZKRIEG_NAME"
+			history = FAI_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		AIS = {
+		    minor = yes
+			name = "AIS_BLITZKRIEG_NAME"
+			history = AIS_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+			}
+			focuses = {
+			}
+		}
+		
+		effect = {
+			randomize_weather = 12345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+    }   
+}

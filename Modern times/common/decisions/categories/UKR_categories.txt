@@ -1,0 +1,35 @@
+# Существующая категория: повторный ультиматум и интеграция территорий
+UKR_category = {
+    icon = infiltrate_state
+    picture = GFX_decision_cat_generic_roman_empire
+    priority = 100
+
+    allowed = {
+        original_tag = UKR
+    }
+
+    visible = {
+        OR = {
+            has_country_flag = UKR_integraciya_territoriy_razreshena
+            has_country_flag = UKR_hodak_postponed
+        }
+    }
+}
+
+# Отдельная категория для провозглашения Украинской империи
+UKR_empire_category = {
+    icon = generic_political_reform
+    picture = GFX_decision_UKR_empire
+    priority = 101 
+
+    allowed = {
+        original_tag = UKR
+    }
+
+    visible = {
+        has_country_flag = UKR_empire_decision_unlocked
+        NOT = {
+            has_country_flag = UKR_empire_formed
+        }
+    }
+}

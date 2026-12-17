@@ -1,0 +1,38 @@
+capital = 1083
+
+MOL = {
+	set_autonomy = {
+		target = PRD
+		autonomy_state = PRD_puppet
+	}
+}
+
+set_research_slots = 2
+
+add_equipment_to_stockpile = {
+	type = support_equipment
+	amount = 500
+}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1996.12.22"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+recruit_character = PRD_igor_smirnov
+recruit_character = PRD_dmitriy_corchinsciy
+recruit_character = PRD_mihail_bergman
+recruit_character = PRD_oleg_horjan
+
+set_popularities = {
+	democratic = 7
+	neutrality = 65
+	communism = 25
+	fascism = 3
+}
+
+recruit_character = PRD_igor_smirnov
+
+oob = "PRD_2000"

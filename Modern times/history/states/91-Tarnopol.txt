@@ -1,0 +1,43 @@
+state={
+	id=91
+	name="STATE_91" # Lwow
+	manpower = 2677000
+	
+	resources = {
+		coal = 6
+		oil = 2
+	}
+	
+	state_category = city
+	
+	history={
+		owner = UKR
+		victory_points = {
+			11479 15
+		}
+		victory_points = {
+			491 3
+		}
+		
+		victory_points = {
+			6557 1
+		}
+		
+		victory_points = {
+			6483 1
+		}
+		
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			air_base = 2
+		}
+		add_core_of = UKR
+	}
+
+	provinces={
+		 536 6431 6460 6483 9468 9558 11479 
+	}
+
+	local_supplies=0.0 
+}

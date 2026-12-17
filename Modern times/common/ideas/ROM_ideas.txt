@@ -1,0 +1,77 @@
+ideas = {
+	country = {
+		# 1. Приріст популярності (+0.10 на день)
+		ROM_communist_drift_idea = {
+			picture = generic_communist_drift_bonus
+			allowed = { always = yes }
+			modifier = {
+				communism_drift = 0.10
+			}
+		}
+
+		ROM_neutrality_drift_idea = {
+			picture = generic_neutrality_drift_bonus
+			allowed = { always = yes }
+			modifier = {
+				neutrality_drift = 0.10
+			}
+		}
+
+		ROM_fascist_drift_idea = {
+			picture = generic_fascist_drift_bonus
+			allowed = { always = yes }
+			modifier = {
+				fascism_drift = 0.10
+			}
+		}
+
+		# 2. Фінальні бафи
+		ROM_communist_buff = {
+			name = "For the Good of the Party"
+			picture = generic_communist_drift_bonus
+			allowed = { always = yes }
+			modifier = {
+				conscription = 0.02
+				production_speed_industrial_complex_factor = 0.15
+				industrial_capacity_factory = 0.10  # +10% до об'єму виробництва (Output)
+			}
+		}
+
+		ROM_neutrality_buff = {
+			name = "Power of the Tsar"
+			picture = generic_neutrality_drift_bonus
+			allowed = { always = yes }
+			modifier = {
+				political_power_gain = 0.15
+				diplomatic_relation_acceptance = 35
+				
+				# Прямий і дуже відчутний бонус до росту підпорядкування
+				compliance_growth = 1.40
+				# Також знижує ріст опору на окупованих землях:
+				resistance_growth = -0.20
+			}
+		}
+
+		ROM_fascist_buff = {
+			name = "Labor and Patriotism"
+			picture = generic_fascist_drift_bonus
+			allowed = { always = yes }
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				war_support_factor = 0.10
+				training_time_army_factor = -0.10 # -10% до часу тренування дивизій (прискорення)
+				mobilization_speed = 0.50
+				conscription = 0.01
+			}
+		}
+
+		# 3. Промислові бафи з фокусного дерева
+		ROM_civ_factory_speed_permanent = {
+			picture = generic_production_bonus
+			allowed = { always = yes }
+			modifier = {
+				production_speed_industrial_complex_factor = 0.05 # +5% до швидкості будівництва цивільних фабрик
+			}
+		}
+	}
+}

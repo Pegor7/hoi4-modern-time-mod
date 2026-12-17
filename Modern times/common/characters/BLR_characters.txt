@@ -1,0 +1,159 @@
+characters = {
+
+    BLR_aleksandr_lukashenko = {
+        name = BLR_aleksandr_lukashenko
+        portraits = {
+            civilian = {
+                large = GFX_BLR_aleksandr_lukashenko
+            }
+            army = {
+                large = GFX_BLR_aleksandr_lukashenko
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = moderatism
+            traits = { MOL_P }
+            desc = BLR_aleksandr_lukashenko_desc
+        }
+    }
+	
+	 BLR_anatoliy_lebedko = {
+        name = BLR_anatoliy_lebedko
+        portraits = {
+            civilian = {
+                large = GFX_BLR_anatoliy_lebedko
+            }
+            army = {
+                large = GFX_BLR_anatoliy_lebedko
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = liberalism
+            traits = { ROM_liberalism }
+            desc = BLR_anatoliy_lebedko_desc
+        }
+    }
+	
+	BLR_zenon_poznyk = {
+        name = BLR_zenon_poznyk
+        portraits = {
+            civilian = {
+                large = GFX_BLR_zenon_poznyk
+            }
+            army = {
+                large = GFX_BLR_zenon_poznyk
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = fascism_ideology
+            traits = { ROM_liberalism }
+            desc = BLR_zenon_poznyk_desc
+        }
+    }
+	
+	BLR_victor_chikin = {
+        name = BLR_victor_chikin
+        portraits = {
+            civilian = {
+                large = GFX_BLR_victor_chikin
+            }
+            army = {
+                large = GFX_BLR_victor_chikin
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = stalinism
+            traits = { ROM_liberalism }
+            desc = BLR_victor_chikin_desc
+        }
+    }
+	
+	BLR_victor_chikin_c = {
+        name = BLR_victor_chikin_c
+        portraits = {
+            civilian = {
+                small = GFX_BLR_victor_chikin_c
+            }
+            army = {
+                small = GFX_BLR_victor_chikin_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = BLR_victor_chikin_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_kommunist }
+            can_be_fired = yes
+        }
+    }
+
+    BLR_zenon_poznyk_c = {
+        name = BLR_zenon_poznyk_c
+        portraits = {
+            civilian = {
+                small = GFX_BLR_zenon_poznyk_c
+            }
+            army = {
+                small = GFX_BLR_zenon_poznyk_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = BLR_zenon_poznyk_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_fascist }
+            can_be_fired = yes
+        }
+    }
+
+    BLR_anatoliy_lebedko_c = {
+        name = BLR_anatoliy_lebedko_c
+        portraits = {
+            civilian = {
+                small = GFX_BLR_anatoliy_lebedko_c
+            }
+            army = {
+                small = GFX_BLR_anatoliy_lebedko_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = BLR_anatoliy_lebedko_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_democrat }
+            can_be_fired = yes
+        }
+    }
+
+    BLR_aleksandr_lukashenko_c = {
+        name = BLR_aleksandr_lukashenko_c
+        portraits = {
+            civilian = {
+                small = GFX_BLR_aleksandr_lukashenko_c
+            }
+            army = {
+                small = GFX_BLR_aleksandr_lukashenko_c
+            }
+        }
+        gender = male
+        advisor = {
+            slot = political_advisor
+            idea_token = BLR_aleksandr_lukashenko_c_advisor
+            ledger = civilian
+            cost = 150
+            traits = { ROM_neutrality_c }
+            can_be_fired = yes
+        }
+    }
+	
+}

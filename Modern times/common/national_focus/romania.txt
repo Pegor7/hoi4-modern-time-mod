@@ -1,0 +1,217 @@
+focus_tree = {
+	id = ROM_modern_times_focus_tree
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ROM
+		}
+	}
+
+	default = no
+
+	# 1. Політичний фокус
+	focus = {
+		id = ROM_political_power
+		icon = GFX_goal_generic_demand_territory
+		x = 2
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+
+	# 2. Промисловий фокус 1
+	focus = {
+		id = ROM_industrial_growth
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 7
+		y = 0
+		cost = 5
+		completion_reward = {
+			# Додаємо фабрику та 1 слот під забудову
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			# Покращення інфраструктури в Бухаресті (state 80)
+			46 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			# Залізниця 2 рівня чітко по вказаних провінціях
+			build_railway = {
+				path = { 11657 3630 11588 818 6658 9617 }
+				level = 2
+			}
+		}
+	}
+
+	# 2.1. Промисловий фокус 2 (вічний бафф)
+	focus = {
+		id = ROM_industrial_growth_2
+		icon = GFX_goal_generic_production
+		x = 7
+		y = 1
+		cost = 10
+		prerequisite = { focus = ROM_industrial_growth }
+		
+		completion_reward = {
+			# Вічний бафф +5% до швидкості будівництва цивільних фабрик
+			add_ideas = ROM_civ_factory_speed_permanent
+
+			# +2 слоти та 2 цивільні фабрики
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	# 3. Комуністичний старт
+	focus = {
+		id = ROM_communist_branch
+		icon = GFX_goal_support_communism
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = { focus = ROM_political_power }
+		mutually_exclusive = { focus = ROM_neutrality_branch focus = ROM_fascist_branch }
+		completion_reward = {
+			add_ideas = ROM_communist_drift_idea
+		}
+	}
+
+	# 4. Нейтральний старт
+	focus = {
+		id = ROM_neutrality_branch
+		icon = GFX_goal_generic_neutrality
+		x = 2
+		y = 1
+		cost = 10
+		prerequisite = { focus = ROM_political_power }
+		mutually_exclusive = { focus = ROM_communist_branch focus = ROM_fascist_branch }
+		completion_reward = {
+			add_ideas = ROM_neutrality_drift_idea
+		}
+	}
+
+	# 5. Фашистський старт
+	focus = {
+		id = ROM_fascist_branch
+		icon = GFX_goal_support_fascism
+		x = 4
+		y = 1
+		cost = 10
+		prerequisite = { focus = ROM_political_power }
+		mutually_exclusive = { focus = ROM_communist_branch focus = ROM_neutrality_branch }
+		completion_reward = {
+			add_ideas = ROM_fascist_drift_idea
+		}
+	}
+
+	# 6. Комуністична революція
+	focus = {
+		id = ROM_communist_revolution
+		icon = GFX_goal_support_communism
+		x = 0
+		y = 2
+		cost = 10
+		prerequisite = { focus = ROM_communist_branch }
+		available = { communism > 0.399 }
+		completion_reward = {
+			set_politics = {
+				ruling_party = communism
+				elections_allowed = no
+			}
+			add_ideas = ROM_communist_buff
+		}
+	}
+
+	# 7. Монархічний переворот
+	focus = {
+		id = ROM_monarchy_restoration
+		icon = GFX_goal_generic_neutrality
+		x = 2
+		y = 2
+		cost = 10
+		prerequisite = { focus = ROM_neutrality_branch }
+		available = { neutrality > 0.399 }
+		completion_reward = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			add_ideas = ROM_neutrality_buff
+		}
+	}
+
+	# 8. Фашистський режим
+	focus = {
+		id = ROM_fascist_takeover
+		icon = GFX_goal_support_fascism
+		x = 4
+		y = 2
+		cost = 10
+		prerequisite = { focus = ROM_fascist_branch }
+		available = { fascism > 0.399 }
+		completion_reward = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			add_ideas = ROM_fascist_buff
+		}
+	}
+
+	# 9. Продовження фашизму: "Old Dream, New Methods"
+	focus = {
+		id = ROM_old_dream_new_methods
+		icon = GFX_goal_generic_major_war
+		
+		x = 4
+		y = 3
+		cost = 10
+		
+		prerequisite = { focus = ROM_fascist_takeover }
+		
+		completion_reward = {
+			# 1. Претензія на Софію (state 48)
+			48 = {
+				add_claim_by = ROM
+			}
+
+			# 2. Активація рішення з тултіпом
+			custom_effect_tooltip = ROM_can_integrate_bulgaria_tt
+			set_country_flag = ROM_can_integrate_bulgaria
+		}
+	}
+}

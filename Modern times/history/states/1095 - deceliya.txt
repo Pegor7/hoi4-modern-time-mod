@@ -1,0 +1,32 @@
+state= {
+	id = 1095
+	name = "STATE_1095"
+	manpower = 347959
+	
+	state_category = rural
+	resources={
+		chromium = 3 # was: 4
+	}
+
+	history =
+	{
+		owner = AAD
+		add_core_of = CYP
+		add_core_of = CYN
+		add_core_of = ENG
+		add_core_of = AAD
+		
+		victory_points = {
+			13425 1
+		}
+		
+		buildings = {
+			infrastructure = 2
+			air_base = 1	
+		}
+
+	}
+	provinces = { 13425 }
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,20 @@
+characters = {
+
+    BOS_egor = {
+        name = BOS_egor
+        portraits = {
+            civilian = {
+                large = GFX_BOS_egor
+            }
+            army = {
+                large = GFX_BOS_egor
+            }
+        }
+        gender = male
+        country_leader = {
+            ideology = centrism
+            traits = { MOL_P }
+            desc = GFX_BOS_egor_desc
+        }
+    }
+}

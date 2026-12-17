@@ -1,0 +1,578 @@
+
+ideas = {
+
+    industrial_concern = {
+
+        # =========================================================
+        # БЕЛНЕФТЕХИМ
+        # =========================================================
+
+        BLR_belneftekhim = {
+
+            picture = GFX_idea_BLR_belneftekhim
+
+            allowed = {
+                original_tag = BLR
+            }
+
+            visible = {
+                original_tag = BLR
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_oil_factor = 0.10
+                production_speed_synthetic_refinery_factor = 0.10
+                local_resources_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # БЕЛЛЕГПРОМ
+        # =========================================================
+
+        BLR_belegprom = {
+
+            picture = GFX_idea_BLR_belegprom
+
+            allowed = {
+                original_tag = BLR
+            }
+
+            visible = {
+                original_tag = BLR
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.05
+            }
+
+            modifier = {
+                production_factory_efficiency_gain_factor = 0.05
+                production_speed_industrial_complex_factor = 0.05
+                consumer_goods_factor = -0.02
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # БЕЛЛЕСБУМПРОМ
+        # =========================================================
+
+        BLR_bellesbumprom = {
+
+            picture = GFX_idea_BLR_bellesbumprom
+
+            allowed = {
+                original_tag = BLR
+            }
+
+            visible = {
+                original_tag = BLR
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                local_resources_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_factory_efficiency_gain_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # БЕЛГОСПИЩЕПРОМ
+        # =========================================================
+
+        BLR_belgospishcheprom = {
+
+            picture = GFX_idea_BLR_belgospishcheprom
+
+            allowed = {
+                original_tag = BLR
+            }
+
+            visible = {
+                original_tag = BLR
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.05
+            }
+
+            modifier = {
+                consumer_goods_factor = -0.05
+                production_factory_efficiency_gain_factor = 0.05
+                production_speed_industrial_complex_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # БЕЛТОПГАЗ
+        # =========================================================
+
+        BLR_beltopgaz = {
+
+            picture = GFX_idea_BLR_beltopgaz
+
+            allowed = {
+                original_tag = BLR
+            }
+
+            visible = {
+                original_tag = BLR
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_oil_factor = 0.05
+                fuel_gain_factor_from_states = 0.10
+                production_speed_synthetic_refinery_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # БЕЛПРОМСТРОЙМАТЕРИАЛЫ
+        # =========================================================
+
+        BLR_belpromstroymaterialy = {
+
+            picture = GFX_idea_BLR_belpromstroymaterialy
+
+            allowed = {
+                original_tag = BLR
+            }
+
+            visible = {
+                original_tag = BLR
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_speed_industrial_complex_factor = 0.10
+                production_speed_infrastructure_factor = 0.10
+                production_speed_arms_factory_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # ENERGOCOM — ЭНЕРГЕТИЧЕСКИЙ КОНЦЕРН МОЛДОВЫ
+        # =========================================================
+
+        MOL_sa_energocom = {
+
+            picture = GFX_idea_MOL_sa_energocom
+
+            allowed = {
+                original_tag = MOL
+            }
+
+            visible = {
+                original_tag = MOL
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_oil_factor = 0.05
+                fuel_gain_factor_from_states = 0.10
+                production_speed_industrial_complex_factor = 0.05
+                stability_factor = 0.02
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # AUTOMALL GROUP — АВТОМОБИЛЬНЫЕ КОМПЛЕКТУЮЩИЕ
+        # =========================================================
+
+        MOL_automall_group = {
+
+            picture = GFX_idea_MOL_automall_group
+
+            allowed = {
+                original_tag = MOL
+            }
+
+            visible = {
+                original_tag = MOL
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.05
+            }
+
+            modifier = {
+                production_factory_efficiency_gain_factor = 0.10
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_arms_factory_factor = 0.05
+                production_speed_industrial_complex_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # МОЛДАВСКИЙ МЕТАЛЛУРГИЧЕСКИЙ ЗАВОД — РЫБНИЦА
+        # =========================================================
+
+        MOL_mmz = {
+
+            picture = GFX_idea_MOL_mmz
+
+            allowed = {
+                original_tag = MOL
+            }
+
+            visible = {
+                original_tag = MOL
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                local_resources_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_speed_arms_factory_factor = 0.10
+                production_factory_efficiency_gain_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # MILEȘTII MICI — ВИНОДЕЛЬЧЕСКИЙ КОМБИНАТ
+        # =========================================================
+
+        MOL_mileshtiy_mich = {
+
+            picture = GFX_idea_MOL_mileshtiy_mich
+
+            allowed = {
+                original_tag = MOL
+            }
+
+            visible = {
+                original_tag = MOL
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.05
+            }
+
+            modifier = {
+                consumer_goods_factor = -0.03
+                production_speed_industrial_complex_factor = 0.05
+                stability_factor = 0.03
+                political_power_gain = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # FORD OTOSAN ROMANIA — АВТОМОБИЛЕСТРОЕНИЕ
+        # =========================================================
+
+        ROM_ford_otosan = {
+
+            picture = GFX_idea_ROM_ford_otosan
+
+            allowed = {
+                original_tag = ROM
+            }
+
+            visible = {
+                original_tag = ROM
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_factory_efficiency_gain_factor = 0.10
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_industrial_complex_factor = 0.05
+                production_speed_arms_factory_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # ROMPETROL — НЕФТЕПЕРЕРАБОТКА И ЛОГИСТИКА
+        # =========================================================
+
+        ROM_rompetrol = {
+
+            picture = GFX_idea_ROM_rompetrol
+
+            allowed = {
+                original_tag = ROM
+            }
+
+            visible = {
+                original_tag = ROM
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_oil_factor = 0.15
+                production_speed_synthetic_refinery_factor = 0.10
+                fuel_gain_factor_from_states = 0.10
+                local_resources_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # ALRO SLATINA — АЛЮМИНИЕВАЯ ПРОМЫШЛЕННОСТЬ
+        # =========================================================
+
+        ROM_alro_slatina = {
+
+            picture = GFX_idea_ROM_alro_slatina
+
+            allowed = {
+                original_tag = ROM
+            }
+
+            visible = {
+                original_tag = ROM
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                local_resources_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_factory_efficiency_gain_factor = 0.05
+                production_speed_arms_factory_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # CHIMCOMPLEX — ХИМИЧЕСКАЯ ПРОМЫШЛЕННОСТЬ
+        # =========================================================
+
+        ROM_chimcomplex = {
+
+            picture = GFX_idea_ROM_chimcomplex
+
+            allowed = {
+                original_tag = ROM
+            }
+
+            visible = {
+                original_tag = ROM
+            }
+
+            cost = 150
+
+            research_bonus = {
+                industry = 0.10
+            }
+
+            modifier = {
+                production_speed_synthetic_refinery_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_factory_efficiency_gain_factor = 0.05
+                local_resources_factor = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+
+
+        # =========================================================
+        # VAT — TIPOGRAFIA VATICANA
+        # =========================================================
+
+        VAT_tipografia_vaticana = {
+
+            picture = GFX_idea_VAT_tipografia_vaticana
+
+            allowed = {
+                original_tag = VAT
+            }
+
+            visible = {
+                original_tag = VAT
+            }
+
+            cost = 150
+
+            modifier = {
+                production_speed_buildings_factor = 0.05
+                stability_factor = 0.02
+                political_power_gain = 0.05
+            }
+
+            ai_will_do = {
+                factor = 1
+            }
+        }
+		
+		UKR_metinvest = {
+
+    picture = GFX_idea_UKR_metinvest
+
+    allowed = {
+        original_tag = UKR
+    }
+
+    visible = {
+        original_tag = UKR
+    }
+
+    cost = 150
+	
+	 research_bonus = {
+          industry = 0.15
+     }
+
+    modifier = {
+        local_resources_factor = 0.15
+        production_lack_of_resource_penalty_factor = -0.15
+		state_resource_steel = 20
+    }
+
+    ai_will_do = {
+        factor = 1
+    }
+}
+
+UKR_DTEK = {
+
+    picture = GFX_idea_UKR_DTEK
+
+    allowed = {
+        original_tag = UKR
+    }
+
+    visible = {
+        original_tag = UKR
+    }
+
+    cost = 150
+	
+	research_bonus = {
+         industry = 0.05
+    }
+	
+    modifier = {
+        local_resources_factor = 0.15
+        production_lack_of_resource_penalty_factor = -0.15
+		state_resource_coal = 20
+    }
+
+    ai_will_do = {
+        factor = 1
+    }
+}
+
+    }
+}

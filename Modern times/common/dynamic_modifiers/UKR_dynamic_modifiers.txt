@@ -1,0 +1,9 @@
+UKR_100_BUNKER_LIMIT = {
+    enable = {
+        always = yes
+    }
+
+    icon = GFX_modifiers_generic_defense
+
+    state_bunker_max_level_terrain_limit = 95
+}

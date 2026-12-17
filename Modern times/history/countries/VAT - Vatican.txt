@@ -1,0 +1,48 @@
+capital = 1087
+
+set_research_slots = 3
+set_convoys = 0
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1999.3.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+recruit_character = VAT_jan_pavel_II
+recruit_character = VAT_carlo_martini
+recruit_character = VAT_yozef_ratcinger
+recruit_character = VAT_oskar_maradyaga
+recruit_character = VAT_andjelo_sodano
+
+set_popularities = {
+    democratic = 0
+    neutrality = 100
+    communism = 0
+    fascism = 0
+}
+
+set_technology = {
+    infantry_weapons = 1
+    trench_warfare = 1
+    tech_support = 1
+    tech_engineers = 1
+    gw_artillery = 1
+    interwar_artillery = 1
+    convoy = 1
+    fuel_silos = 1
+    fuel_refining = 1
+    synth_oil_experiments = 1
+}
+
+add_ideas = VAT_special_conscription
+
+promote_character = VAT_jan_pavel_II
+
+oob = "VAT_2000"
+
+add_equipment_to_stockpile = {
+    type = infantry_equipment_0
+    amount = 500
+}

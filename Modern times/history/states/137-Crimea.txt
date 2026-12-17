@@ -1,0 +1,55 @@
+state = {
+	id = 137
+	name = "STATE_137"
+	manpower = 2461000
+	
+	resources = {
+    steel = 3
+    oil = 2
+    }
+	
+	state_category = city
+
+	history = {
+
+		owner = UKR
+
+		victory_points = {
+			3686 3 # Sevastopol
+		}
+
+		victory_points = {
+			9680 1 # Kerch
+		}
+
+		victory_points = {
+			6704 1 # Yalta
+		}
+
+		victory_points = {
+			705 3 # Simferopol
+		}
+
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			dockyard = 1
+		}
+
+		add_core_of = UKR
+		add_core_of = RUS
+
+		1939.1.1 = {
+			buildings = {
+				
+			}
+		}
+	}
+
+	provinces = {
+		705 3686 3722 6704 6724 9677 9680 9718 11649 
+	}
+
+	local_supplies = 10.0 
+}

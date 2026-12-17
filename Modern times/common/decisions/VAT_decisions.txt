@@ -1,0 +1,39 @@
+VAT_category = {
+
+    PAP_decisions = {
+	    
+        icon = infiltrate_state
+
+        allowed = {
+            tag = VAT
+        }
+		
+		visible = {
+		    has_country_flag = VAT_category_d
+		}
+		
+        highliglt_states = {
+            state = 2
+            state = 157
+        }
+		
+        fire_only_once = yes
+     
+        available = {
+            is_subject = no
+            controls_state = 1087
+            controls_state = 2
+            controls_state = 157 
+        } 
+		
+        complete_effect = {
+            set_cosmetic_tag = PAP
+            2 = {
+                add_core_of = ROOT
+            }
+            157 = {
+                add_core_of = ROOT
+            }
+        } 
+    }
+}
